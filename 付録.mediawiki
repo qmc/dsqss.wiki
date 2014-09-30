@@ -1,0 +1,3 @@
+*プログラム設計、構造ドキュメント
+
+dsqss-1.1.16/doc/program_document/html/index.html を直接ブラウザで開いてください。
