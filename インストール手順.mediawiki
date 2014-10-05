@@ -6,8 +6,8 @@
 
 === インストール ===
 
- $ tar xvf dsqss-1.1.15.tar.bz2
- $ cd dsqss-1.1.15
+ $ tar xvf dsqss-1.1.16.tar.bz2
+ $ cd dsqss-1.1.16
  $ vi runConfigure
      #実行環境にあわせて以下の項目を修正してください。
      # モジュールdlaはMPIでのコンパイルが必須です。PARALLEL=YESと指定してください。
