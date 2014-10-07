@@ -49,7 +49,7 @@ DSQSSは，格子などの離散空間上で定義された量子多体問題を
 
 
    ++ 謝辞サンプル ++
- Numerical results in the present paper were obtained by the quantum Monte Carlo program DSQSS(https://github.com/dsqss/repo/wiki/).
+ Numerical results in the present paper were obtained by the quantum Monte Carlo program DSQSS(https://github.com/dsqss/repo/wiki).
 
 
 == 謝辞 ==
