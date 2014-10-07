@@ -6,7 +6,7 @@
 
 === インストール ===
 
- $ tar xvf dsqss-1.1.16.tar.bz2
+ $ tar xvf dsqss-1.1.16.tar.gz
  $ cd dsqss-1.1.16
  $ vi runConfigure
      #実行環境にあわせて以下の項目を修正してください。
@@ -55,7 +55,7 @@ $INSTALL_DIR/bin配下に実行モジュール '''dla''' , '''dla_alg''' , '''la
 
 
 
- $ cd dsqss-1.1.15
+ $ cd dsqss-1.1.16
  $ ./runConfigure
  $ make
  $ make check
