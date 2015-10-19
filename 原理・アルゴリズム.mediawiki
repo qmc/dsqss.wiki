@@ -1,6 +1,3 @@
-<script src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML">
-</script>
-
 === 経路積分サンプリング ===
 DSQSSでは，分配関数を
 
