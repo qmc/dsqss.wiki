@@ -2,7 +2,7 @@
 DSQSSでは，分配関数を
 
 ```math
-\\(Z\equiv \mbox{Tr}\,e^{-\beta H}=\sum\limits_S {W\left( S \right)}
+Z\equiv \mbox{Tr}\,e^{-\beta H}=\sum\limits_S {W\left( S \right)}
 ```
 
 と経路積分表示したのち，マルコフ過程によって状態 ''S'' を確率的時系列的に発生し，これをサンプリングしている．ここで ''H'' は系を記述するハミルトニアンであり，「状態」とは ''d+1''次元時空上で定義された古典変数の
