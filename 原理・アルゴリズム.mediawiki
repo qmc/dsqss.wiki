@@ -9,9 +9,11 @@ $$Z\equiv \mbox{Tr}\,e^{-\beta H}=\sum\limits_S {W\left( S \right)}$$
 
 
 $$  {\left\langle Q \right\rangle \equiv {\mbox{Tr}\left({e^{-\beta H}Q} \right)}/ \mathord{\mbox{Tr}\left({e^{-\beta H}} \right)}} $$
+
 は ''Q'' に対応する観測量 ''Q(S)'' の統計的期待値
 
-<math>   {\left\langle Q \right\rangle_{\mbox{MC}} =\frac{1}{N_{\mbox{smp}} }\sum\limits_{t=N_{\mbox{eq}} +1}^{N_{\mbox{smp}} +N_{\mbox{eq}} } {Q\left({S_{t} } \right)}} </math><br>
+$$  {\left\langle Q \right\rangle_{\mbox{MC}} =\frac{1}{N_{\mbox{smp}} }\sum\limits_{t=N_{\mbox{eq}} +1}^{N_{\mbox{smp}} +N_{\mbox{eq}} } {Q\left({S_{t} } \right)}} $$
+
 によって近似される．この近似は初期条件の影響による系統誤差と，サンプリングによる統計誤差を含む．系統誤差が無視できるためには， ''Neq'' が初期緩和時間よりも大きいことが必要であり，その限りで収束は指数関数的に
 速やかである．一方統計誤差はサンプル数を大きくしたときに，この ''1/2'' 乗に逆比例して小さくなることが期待される.
 
@@ -50,16 +52,16 @@ $$  {\left\langle Q \right\rangle \equiv {\mbox{Tr}\left({e^{-\beta H}Q} \right)
 === バーテックス配置 ===
 分配関数に現れる重み ''W(S)'' は格子点 ''i,j'' 間の相互作用を ''Hij'' として,
 
-<math>
+$$
 W(S)=\prod\limits_{(ij),\tau } \langle {S_{i}(\tau + \Delta \tau) S_{j}(\tau + \Delta \tau)}
 |{e^{-\Delta \tau\,H_{ij}}}|{S_{i}(\tau)S_{j}(\tau) \rangle
-
-</math>
+$$
 
 と書ける．ここで，虚数時間 ''τ'' に関する積は ''Δτ'' を単位として離散化されているとする．（これは説明のためであって，実際の計算の連続虚数時間で行われる．） ''Hij'' で相互作用する２実空間の２点 ''i,j'' に関して，虚数時間区間 ''[0,β)'' は状態 ''Si(τ)'' か ''Sj(τ)'' に不連続変化がある時刻によって有限個の区間に分割される．各区間内では，２点の状態は ''Si,Sj)'' は一定であり，密度
 
-<math> {\left\langle {S_{i} S_{j} \left| {E_{0} -H_{ij} } \right|S_{i} S_{j} } \right\rangle}
-</math><br>
+$$ {\left\langle {S_{i} S_{j} \left| {E_{0} -H_{ij} } \right|S_{i} S_{j} } \right\rangle}
+$$
+
 でバーテックスが一様ランダムに確率的に配置される．ここで， ''E0'' はある定数であり
 ，上記の密度が正である限り任意にとることができる．状態一定の区間に配置されるこれ
 らのバーテックスに加えて，状態変化（キンク）のある虚数時刻に対しては，確率１でそ
@@ -68,29 +70,29 @@ W(S)=\prod\limits_{(ij),\tau } \langle {S_{i}(\tau + \Delta \tau) S_{j}(\tau + \
 === ワームの生成・消滅 ===
 ワームの生成はまず時空から一様ランダムに１点を選び，この点にワーム対を生成するかどうかを判定する．消滅はこの逆過程であり，ワーム対が同じ時空点に来た時に一定の確率で消滅する．生成と消滅の間には詳細つり合いが満たされなければならない．（一様ランダムに時空点が選択されたとして）生成が選択される確率を ''Pcreate'' ，（ワーム対が同じ時空点にきたとして）消滅が選択される確率 ''Pannihilate'' とすると，詳細つり合いは，
 
-<math> 
+$$
 {\frac{1}{MN}\times p_{\mbox{create}} =p_{\mbox{annihilate}} \times \eta ^{2} \times
 \langle S_{i}(\tau) | Q_{i}|S_{i}^{\prime }(\tau)\rangle
 \langle S_{i}^{\prime }(\tau)|Q'_{i}|S_{i}(\tau) \rangle
-</math>
+$$
 
 である．ここで， は任意に選ぶことのできるすべての生成消滅過程に共通の定数である．DSQSS では，標準として， ''Pannihilate=1'' ととり，
 
-<math>p_{\mbox{create}}=\left|\langle S_{i}(\tau)|{Q_{i}|S_{i}^{\prime}(\tau)\rangle \right|^{2}/max\left|\langle S_{i}(\tau)|{Q_{i}|S_{i}^{\prime}(\tau)\rangle \right|^{2}</math>
+$$p_{\mbox{create}}=\left|\langle S_{i}(\tau)|{Q_{i}|S_{i}^{\prime}(\tau)\rangle \right|^{2}/max\left|\langle S_{i}(\tau)|{Q_{i}|S_{i}^{\prime}(\tau)\rangle \right|^{2}$$
 
 とすることで詳細釣り合いをみたしているが, ''algorithm.xml'' を ''dla_alg'' を使わずにユーザが独自に編集することによって，ユーザの指定した生成消滅確率でシミュレーションを行うことも可能である.
 
 === ワームの散乱 ===
 バーテックスにおけるワームの散乱はバーテックス自体の重みとワームの持つ重みの間に詳細つり合いが成立するように決定される．たとえば，虚数時刻が増加する方向にサイ>ト ''i'' 上を移動してきたワームが虚数時刻 ''τ'' にあるバーテックスにあたったとし，衝突後はサイト ''j'' を虚数時刻が減少する方向に出ていく過程を考えると，この場合，このような衝突が選ばれる確率 ''P'' と，逆向きの衝突が選ばれる確率 ''P''' との間には
 
-<math>
+$$
 P \times \left\langle S_{i}(\tau+0) S_{j}(\tau+0) | E_{0} -H_{ij} | S_{i}(\tau) S_{j}(\tau) \right\rangle
 \langle S_{i}(\tau) | Q_{i} | S_{i}^{\prime} \rangle
-</math>
+$$
 
-<math>
+$$
 = P^{\prime} \times \left\langle S_{i}(\tau+0) S_{j}(\tau+0) | E_{0} -H_{ij} | S'_{i}(\tau) S'_{j}(\tau) \right\rangle
 \langle S_{j}(\tau) | Q_{j} | S_{j}^{\prime} \rangle
-</math>
+$$
 
 の関係が満たされなければならない．ここで ''Qi,Qj'' はワームを表す非対角演算子， ''Si'(τ),Sj'(()''はワームが通過した後のそれぞれのサイ，時刻の状態である．DSQSSでは， ''algorithm.xml'' ファイルをユーザが直接編修することによって，任意の散乱確率を指定できるほか，ハミルトニアンを指定したときに，このような条件を満たす散乱確率を自動的に計算する機能を持っている．
