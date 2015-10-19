@@ -11,7 +11,7 @@ $$Z\equiv \mbox{Tr}\,e^{-\beta H}=\sum\limits_S {W\left( S \right)}$$
 覚化することが多いため，経路積分のサンプリングによるモンテカルロ法は「世界線モンテカルロ法」とも呼ばれる．マルコフ過程の遷移確率は，定常分布における状態の出現頻度が上記の経路積分表示における重み ''W(S)'' に>比例するように定義される．マルコフ過程で順次出現する状態を ''St(t=1,2,3....)'' としたとき，演算子 ''Q'' の期待値
 
 
-<math>   {\left\langle Q \right\rangle \equiv {\mbox{Tr}\left({e^{-\beta H}Q} \right)}/ \mathord{\mbox{Tr}\left({e^{-\beta H}} \right)}} </math><br>
+$$  {\left\langle Q \right\rangle \equiv {\mbox{Tr}\left({e^{-\beta H}Q} \right)}/ \mathord{\mbox{Tr}\left({e^{-\beta H}} \right)}} $$
 は ''Q'' に対応する観測量 ''Q(S)'' の統計的期待値
 
 <math>   {\left\langle Q \right\rangle_{\mbox{MC}} =\frac{1}{N_{\mbox{smp}} }\sum\limits_{t=N_{\mbox{eq}} +1}^{N_{\mbox{smp}} +N_{\mbox{eq}} } {Q\left({S_{t} } \right)}} </math><br>
