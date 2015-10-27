@@ -194,9 +194,7 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 *出力パラメタ
 ::物理量値、統計誤差の順で表示されます。
 
-<math> 
-%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
-</math>
+[[http://latex.codecogs.com/gif.latex?%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
 
 [[http://latex.codecogs.com/gif.latex?%5cmbox{ene}%5cequiv {%5cleft( {E_{0} -T%5cleft%5clangle {N_{v} } %5cright%5crangle } %5cright)} /V %gif]]
 </math>
