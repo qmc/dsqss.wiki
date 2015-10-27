@@ -221,10 +221,10 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 <br/>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmzs}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
 <br/>
-[[http://latex.codecogs.com/gif.latex? %5cmbox{cov}%5cequiv %5cleft%5clangle {%5cmbox{"coverage of worm paths"}}%5cright%5crangle %5cequiv N_{CYC} %5ctimes %5cleft[ {%5cmbox{len}} %5cright]/V/%5cbeta %gif]]
+[[http://latex.codecogs.com/gif.latex? %5cmbox{cov}%5cequiv %5cleft%5clangle %5cmbox{``coverage of worm paths''}%5cright%5crangle %5cequiv N_{CYC} %5ctimes %5cleft[ {%5cmbox{len}} %5cright]/V/%5cbeta %gif]]
 <br/>
 
-[[http://latex.codecogs.com/gif.latex?%5clangle %5ccdots %5crangle  %5cequiv %5cmbox{``the canonical expectation value at temperature $T$''} %gif]]
+[[http://latex.codecogs.com/gif.latex?%5clangle %5ccdots %5crangle  %5cequiv %5cmbox{``the canonical expectation value at temperature } T %5cmbox{ ''} %gif]]
 <br/>
 [[http://latex.codecogs.com/gif.latex? %5clangle %5ccdots %5crangle_{%5crm MC}  %5cequiv %5cmbox{``Monte Carlo sampling average''} %gif]]
 <br/>
@@ -232,11 +232,11 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 <br/>
 [[http://latex.codecogs.com/gif.latex? c  %5cequiv %5cmbox{``specific heat per volume''} %gif]]
 <br/>
-[[http://latex.codecogs.com/gif.latex? m^{%5cmu}  %5cequiv %5cmbox{``uniform magnetization in $%5cmu$ directionen''} %gif]]
+[[http://latex.codecogs.com/gif.latex? m^{%5cmu}  %5cequiv %5cmbox{``uniform magnetization in } %5cmu %5cmbox{ direction''} %gif]]
 <br/>
-[[http://latex.codecogs.com/gif.latex? S_{%5cmu%5cmu}  %5cequiv %5cmbox{``static structure factor of $%5cmu$ spin component at wave number ${%5cbf q}$''} %gif]]
+[[http://latex.codecogs.com/gif.latex? S_{%5cmu%5cmu}  %5cequiv %5cmbox{``static structure factor of } %5cmu %5cmbox{ spin component at wave number } {%5cbf q} %5cmbox{ ''} %gif]]
 <br/>
-[[http://latex.codecogs.com/gif.latex? %5cchi^{%5cmu%5cmu}  %5cequiv %5cmbox{``susceptilibity of $%5cmu$ spin component at wave number ${%5cbf q}$''} %gif]]
+[[http://latex.codecogs.com/gif.latex? %5cchi^{%5cmu%5cmu}  %5cequiv %5cmbox{``susceptilibity of } %5cmu %5cmbox{ spin component at wave number } {%5cbf q} %5cmbox{ ''} %gif]]
 <br/>
 [[http://latex.codecogs.com/gif.latex? H  %5cequiv %5cmbox{``the Hamiltonian of the system''} = E_0 + %5chat H %gif]]
 <br/>
