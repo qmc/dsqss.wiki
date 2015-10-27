@@ -85,4 +85,4 @@ on-the-fly バーテックス法では，（２）のみである．
 [[http://latex.codecogs.com/gif.latex?P %5ctimes %5cleft%5clangle S_{i}(%5ctau+0) S_{j}(%5ctau+0) %7c E_{0} -H_{ij} %7c S_{i}(%5ctau) S_{j}(%5ctau) %5cright%5crangle %5clangle S_{i}(%5ctau) %7c Q_{i} %7c S_{i}^{%5cprime} %5crangle %gif]]
 [[http://latex.codecogs.com/gif.latex?= P^{%5cprime} %5ctimes %5cleft%5clangle S_{i}(%5ctau+0) S_{j}(%5ctau+0) %7c E_{0} -H_{ij} %7c S'_{i}(%5ctau) S'_{j}(%5ctau) %5cright%5crangle %5clangle S_{j}(%5ctau) %7c Q_{j} %7c S_{j}^{%5cprime} %5crangle %gif]]
 
-の関係が満たされなければならない．ここで ''Qi,Qj'' はワームを表す非対角演算子， ''Si'(τ),Sj'(()''はワームが通過した後のそれぞれのサイ，時刻の状態である．DSQSSでは， ''algorithm.xml'' ファイルをユーザが直接編修することによって，任意の散乱確率を指定できるほか，ハミルトニアンを指定したときに，このような条件を満たす散乱確率を自動的に計算する機能を持っている．
+の関係が満たされなければならない．ここで ''Qi,Qj'' はワームを表す非対角演算子， ''Si'(τ),Sj'(τ)''はワームが通過した後のそれぞれのサイト，時刻の状態である．DSQSSでは， ''algorithm.xml'' ファイルをユーザが直接編修することによって，任意の散乱確率を指定できるほか，ハミルトニアンを指定したときに，このような条件を満たす散乱確率を自動的に計算する機能を持っている．
