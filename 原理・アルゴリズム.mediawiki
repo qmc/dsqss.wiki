@@ -58,9 +58,11 @@ on-the-fly バーテックス法では，（２）のみである．
 分配関数に現れる重み ''W(S)'' は格子点 ''i,j'' 間の相互作用を ''Hij'' として,
 
 [[http://latex.codecogs.com/gif.latex?W(S)=%5cprod%5climits_{(ij),%5ctau } %5clangle {S_{i}(%5ctau + %5cDelta %5ctau) S_{j}(%5ctau + %5cDelta %5ctau)} %7c {e^{-%5cDelta %5ctau%5c,H_{ij}}}%7c{S_{i}(%5ctau)S_{j}(%5ctau) %5crangle%gif]]
+
 と書ける．ここで，虚数時間 ''τ'' に関する積は ''Δτ'' を単位として離散化されているとする．（これは説明のためであって，実際の計算の連続虚数時間で行われる．） ''Hij'' で相互作用する２実空間の２点 ''i,j'' に関して，虚数時間区間 ''[0,β)'' は状態 ''Si(τ)'' か ''Sj(τ)'' に不連続変化がある時刻によって有限個の区間に分割される．各区間内では，２点の状態は ''Si,Sj)'' は一定であり，密度
 
 [[http://latex.codecogs.com/gif.latex? {%5cleft%5clangle {S_{i} S_{j} %5cleft%7c {E_{0} -H_{ij} } %5cright%7cS_{i} S_{j} } %5cright%5crangle}%gif]]
+
 でバーテックスが一様ランダムに確率的に配置される．ここで， ''E0'' はある定数であり
 ，上記の密度が正である限り任意にとることができる．状態一定の区間に配置されるこれ
 らのバーテックスに加えて，状態変化（キンク）のある虚数時刻に対しては，確率１でそ
@@ -69,7 +71,8 @@ on-the-fly バーテックス法では，（２）のみである．
 === ワームの生成・消滅 ===
 ワームの生成はまず時空から一様ランダムに１点を選び，この点にワーム対を生成するかどうかを判定する．消滅はこの逆過程であり，ワーム対が同じ時空点に来た時に一定の確率で消滅する．生成と消滅の間には詳細つり合いが満たされなければならない．（一様ランダムに時空点が選択されたとして）生成が選択される確率を ''Pcreate'' ，（ワーム対が同じ時空点にきたとして）消滅が選択される確率 ''Pannihilate'' とすると，詳細つり合いは，
 
-[[http://latex.codecogs.com/gif.latex?{{1%5coverMN%5ctimes p_{%5cmbox{create}} =p_{%5cmbox{annihilate}} %5ctimes %5ceta ^{2} %5ctimes %5clangle S_{i}(%5ctau) %7c Q_{i}%7cS_{i}^{%5cprime }(%5ctau)%5crangle %5clangle S_{i}^{%5cprime }(%5ctau)%7cQ'_{i}%7cS_{i}(%5ctau) %5crangle%gif]]
+[[http://latex.codecogs.com/gif.latex?{{{1%5cover MN}%5ctimes p_{%5cmbox{create}} =p_{%5cmbox{annihilate}} %5ctimes %5ceta ^{2} %5ctimes %5clangle S_{i}(%5ctau) %7c Q_{i}%7cS_{i}^{%5cprime }(%5ctau)%5crangle %5clangle S_{i}^{%5cprime }(%5ctau)%7cQ'_{i}%7cS_{i}(%5ctau) %5crangle%gif]]
+
 である．ここで， は任意に選ぶことのできるすべての生成消滅過程に共通の定数である．DSQSS では，標準として， ''Pannihilate=1'' ととり，
 
 [[http://latex.codecogs.com/gif.latex?p_{%5cmbox{create}}=%5cleft%7c%5clangle S_{i}(%5ctau)%7c{Q_{i}%7cS_{i}^{%5cprime}(%5ctau)%5crangle %5cright%7c^{2}/max%5cleft%7c%5clangle S_{i}(%5ctau)%7c{Q_{i}%7cS_{i}^{%5cprime}(%5ctau)%5crangle %5cright%7c^{2}%gif]]
@@ -81,4 +84,5 @@ on-the-fly バーテックス法では，（２）のみである．
 
 [[http://latex.codecogs.com/gif.latex?P %5ctimes %5cleft%5clangle S_{i}(%5ctau+0) S_{j}(%5ctau+0) %7c E_{0} -H_{ij} %7c S_{i}(%5ctau) S_{j}(%5ctau) %5cright%5crangle %5clangle S_{i}(%5ctau) %7c Q_{i} %7c S_{i}^{%5cprime} %5crangle %gif]]
 [[http://latex.codecogs.com/gif.latex?= P^{%5cprime} %5ctimes %5cleft%5clangle S_{i}(%5ctau+0) S_{j}(%5ctau+0) %7c E_{0} -H_{ij} %7c S'_{i}(%5ctau) S'_{j}(%5ctau) %5cright%5crangle %5clangle S_{j}(%5ctau) %7c Q_{j} %7c S_{j}^{%5cprime} %5crangle %gif]]
+
 の関係が満たされなければならない．ここで ''Qi,Qj'' はワームを表す非対角演算子， ''Si'(τ),Sj'(()''はワームが通過した後のそれぞれのサイ，時刻の状態である．DSQSSでは， ''algorithm.xml'' ファイルをユーザが直接編修することによって，任意の散乱確率を指定できるほか，ハミルトニアンを指定したときに，このような条件を満たす散乱確率を自動的に計算する機能を持っている．
