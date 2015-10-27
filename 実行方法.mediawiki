@@ -195,111 +195,80 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 ::物理量値、統計誤差の順で表示されます。
 
 <math> 
-\mbox{anv}\equiv {\left\langle {N_{v} } \right\rangle } /V \\
+%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
 </math>
 
-<math>
-\mbox{ene}\equiv {\left( {E_{0} -T\left\langle {N_{v} } \right\rangle } \right)} /V \\
+[[http://latex.codecogs.com/gif.latex?%5cmbox{ene}%5cequiv {%5cleft( {E_{0} -T%5cleft%5clangle {N_{v} } %5cright%5crangle } %5cright)} /V %gif]]
 </math>
 
 <math> 
-\mbox{len} \equiv \left\langle {\mbox{``average length of worm paths''}} \right\rangle \\
+%5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
 </math>
 
-<math>
- \mbox{len} \equiv \left\langle {\mbox{``average length of worm paths''}} \right\rangle \\
-</math><br>
-<math>
- \mbox{xmx}\equiv \left\langle \left( \tilde M^{x}({\bf 0}) \right)^2  \right\rangle / (V\beta^2) \\
-</math><br>
-<math>
- \mbox{amzu}\equiv \left\langle M^z({\bf 0}) \right\rangle /V \\
-</math><br>
-<math>
- \mbox{bmzu}\equiv \left\langle \tilde M^z({\bf 0}) \right\rangle /(V\beta) \\
-</math><br>
-<math>
- \mbox{smzu}\equiv \left\langle \left( M^{z}({\bf 0}) \right)^2 \right\rangle /V \\
-</math><br>
-<math>
- \mbox{xmzu}\equiv \left\langle \left( \tilde M^{z}({\bf 0}) \right)^2 \right\rangle /(V\beta^2) \\
-</math><br>
-<math>
- \mbox{amzs}\equiv \left\langle M^z({\bf \pi}) \right\rangle /V \\
-</math><br>
-<math>
- \mbox{bmzs}\equiv \left\langle \tilde M^z({\bf \pi}) \right\rangle /(V\beta) \\
-</math><br>
-<math>
- \mbox{smzs}\equiv \left\langle \left( M^{z}({\bf \pi}) \right)^2 \right\rangle /V \\
-</math><br>
-<math>
- \mbox{xmzs}\equiv \left\langle \left( \tilde M^{z}({\bf \pi}) \right)^2 \right\rangle /(V\beta^2) \\
-</math><br>
-<math>
- \mbox{cov}\equiv \left\langle {\mbox{"coverage of worm paths"}}\right\rangle \equiv N_{CYC} \times \left[ {\mbox{len}} \right]/V/\beta \\
-</math><br>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{xmx}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{x}({%5cbf 0}) %5cright)^2  %5cright%5crangle / (V%5cbeta^2) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{amzu}%5cequiv %5cleft%5clangle M^z({%5cbf 0}) %5cright%5crangle /V %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{bmzu}%5cequiv %5cleft%5clangle %5ctilde M^z({%5cbf 0}) %5cright%5crangle /(V%5cbeta) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{smzu}%5cequiv %5cleft%5clangle %5cleft( M^{z}({%5cbf 0}) %5cright)^2 %5cright%5crangle /V %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{xmzu}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf 0}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{amzs}%5cequiv %5cleft%5clangle M^z({%5cbf %5cpi}) %5cright%5crangle /V %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{bmzs}%5cequiv %5cleft%5clangle %5ctilde M^z({%5cbf %5cpi}) %5cright%5crangle /(V%5cbeta) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{smzs}%5cequiv %5cleft%5clangle %5cleft( M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /V %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{xmzs}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{cov}%5cequiv %5cleft%5clangle {%5cmbox{"coverage of worm paths"}}%5cright%5crangle %5cequiv N_{CYC} %5ctimes %5cleft[ {%5cmbox{len}} %5cright]/V/%5cbeta %gif]]
+<br/>
 
-<math>
-\langle \cdots \rangle  \equiv \mbox{``the canonical expectation value at temperature $T$''} \\
-</math><br>
-<math>
- \langle \cdots \rangle_{\rm MC}  \equiv \mbox{``Monte Carlo sampling average''} \\
-</math><br>
-<math>
- \epsilon  \equiv \mbox{``energy per volume''} \\
-</math><br>
-<math>
- c  \equiv \mbox{``specific heat per volume''} \\
-</math><br>
-<math>
- m^{\mu}  \equiv \mbox{``uniform magnetization in $\mu$ directionen''} \\
-</math><br>
-<math>
- S_{\mu\mu}  \equiv \mbox{``static structure factor of $\mu$ spin component at wave number ${\bf q}$''} \\
-</math><br>
-<math>
- \chi^{\mu\mu}  \equiv \mbox{``susceptilibity of $\mu$ spin component at wave number ${\bf q}$''} \\
-</math><br>
-<math>
- H  \equiv \mbox{``the Hamiltonian of the system''} = E_0 + \hat H \\
-</math><br>
-<math>
- T  \equiv 1/\beta =\mbox{``temperature''} \\
-</math><br>
-<math>
- V  \equiv \mbox{``total number of lattice points''} \\
-</math><br>
-<math>
- E_0  \equiv \mbox{``sum of base energy of all interactions''} \\
-</math><br>
-<math>
- N_{v}  \equiv \mbox{``total number of vertices''} \\
-</math><br>
-<math>
- M^{\mu }({\bf q})  \equiv \sum_{\bf R} e^{-i{\bf qR}} S^{\mu }\left( {\bf R} \right) \,\,\,\,\left( {\mu =x,y,z} \right) \\
-</math><br>
-<math>
- \mbox{NCYC}  \equiv \mbox{``number of worm cycles in one Monte Carlo step''} \\
-</math><br>
-<math>
- {\bf 0}  \equiv (0,0,\cdots,0) \\
-</math><br>
-<math>
- {\bf \pi}  \equiv (\pi,\pi,\cdots,\pi) \\
-</math><br>
+[[http://latex.codecogs.com/gif.latex?%5clangle %5ccdots %5crangle  %5cequiv %5cmbox{``the canonical expectation value at temperature $T$''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5clangle %5ccdots %5crangle_{%5crm MC}  %5cequiv %5cmbox{``Monte Carlo sampling average''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cepsilon  %5cequiv %5cmbox{``energy per volume''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? c  %5cequiv %5cmbox{``specific heat per volume''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? m^{%5cmu}  %5cequiv %5cmbox{``uniform magnetization in $%5cmu$ directionen''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? S_{%5cmu%5cmu}  %5cequiv %5cmbox{``static structure factor of $%5cmu$ spin component at wave number ${%5cbf q}$''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cchi^{%5cmu%5cmu}  %5cequiv %5cmbox{``susceptilibity of $%5cmu$ spin component at wave number ${%5cbf q}$''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? H  %5cequiv %5cmbox{``the Hamiltonian of the system''} = E_0 + %5chat H %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? T  %5cequiv 1/%5cbeta =%5cmbox{``temperature''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? V  %5cequiv %5cmbox{``total number of lattice points''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? E_0  %5cequiv %5cmbox{``sum of base energy of all interactions''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? N_{v}  %5cequiv %5cmbox{``total number of vertices''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? M^{%5cmu }({%5cbf q})  %5cequiv %5csum_{%5cbf R} e^{-i{%5cbf qR}} S^{%5cmu }%5cleft( {%5cbf R} %5cright) %5c,%5c,%5c,%5c,%5cleft( {%5cmu =x,y,z} %5cright) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5cmbox{NCYC}  %5cequiv %5cmbox{``number of worm cycles in one Monte Carlo step''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? {%5cbf 0}  %5cequiv (0,0,%5ccdots,0) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? {%5cbf %5cpi}  %5cequiv (%5cpi,%5cpi,%5ccdots,%5cpi) %gif]]
+<br/>
 
-<math>
- {\cal T}  \equiv \mbox{``time ordered product''} \\
-</math><br>
-<math>
- \tilde Q  \equiv \int_0^{\beta} d\tau\, Q(\tau)
- \,\,\,\left( {Q:\mbox{ any operator}} \right) \\
-</math><br>
-<math>
- %\left\langle {Q;Q} \right\rangle \equiv \frac{1}{\beta }\int_0^\beta {d\tau \left\langle {Q\left( \tau \right)Q\left( 0 \right)} \right\rangle }
- %\,\,\,\left( {Q:\mbox{ any operator}} \right) \\
-</math><br>
+[[http://latex.codecogs.com/gif.latex? {%5ccal T}  %5cequiv %5cmbox{``time ordered product''} %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %5ctilde Q  %5cequiv %5cint_0^{%5cbeta} d%5ctau%5c, Q(%5ctau)
+ %5c,%5c,%5c,%5cleft( {Q:%5cmbox{ any operator}} %5cright) %gif]]
+<br/>
+[[http://latex.codecogs.com/gif.latex? %%5cleft%5clangle {Q;Q} %5cright%5crangle %5cequiv %5cfrac{1}{%5cbeta }%5cint_0^%5cbeta {d%5ctau %5cleft%5clangle {Q%5cleft( %5ctau %5cright)Q%5cleft( 0 %5cright)} %5cright%5crangle }
+ %%5c,%5c,%5c,%5cleft( {Q:%5cmbox{ any operator}} %5cright) %gif]]
+<br/>
 
 
 サンプル:
