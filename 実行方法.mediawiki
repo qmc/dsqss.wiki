@@ -259,11 +259,9 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 
 [[http://latex.codecogs.com/gif.latex? {%5ccal T}  %5cequiv %5cmbox{``time ordered product''} %gif]]
 <br/>
-[[http://latex.codecogs.com/gif.latex? %5ctilde Q  %5cequiv %5cint_0^{%5cbeta} d%5ctau%5c, Q(%5ctau)
- %5c,%5c,%5c,%5cleft( {Q:%5cmbox{ any operator}} %5cright) %gif]]
+[[http://latex.codecogs.com/gif.latex? %5ctilde Q  %5cequiv %5cint_0^{%5cbeta} d%5ctau%5c, Q(%5ctau)%5c,%5c,%5c,%5cleft( {Q:%5cmbox{ any operator}} %5cright)%gif]]
 <br/>
-[[http://latex.codecogs.com/gif.latex? %%5cleft%5clangle {Q;Q} %5cright%5crangle %5cequiv %5cfrac{1}{%5cbeta }%5cint_0^%5cbeta {d%5ctau %5cleft%5clangle {Q%5cleft( %5ctau %5cright)Q%5cleft( 0 %5cright)} %5cright%5crangle }
- %%5c,%5c,%5c,%5cleft( {Q:%5cmbox{ any operator}} %5cright) %gif]]
+[[http://latex.codecogs.com/gif.latex? %5cleft%5clangle Q;Q %5cright%5crangle %5cequiv {1%5cover%5cbeta}%5cint_0^%5cbeta d%5ctau %5cleft%5clangle Q(%5ctau)Q(0)%5cright%5crangle %5c,%5c,%5c,%5cleft( Q:%5cmbox{ any operator} %5cright)%gif]]
 <br/>
 
 
