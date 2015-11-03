@@ -263,7 +263,7 @@ sample-3では逆温度をパラメータとしたレプリカ交換法を用い
 
 [[https://raw.githubusercontent.com/k-sakakura/test_issp/master/replica_fig1.png]]
 
-=== sample4 物性研システムBでの利用方法（インタラクティブノード）===
+<!-- === sample4 物性研システムBでの利用方法（インタラクティブノード）===
 DSQSSは物性研スパコンにあらかじめインストールされています。 下記のようにパスを通して使用してください。
 
  $ export PATH=/opt/nano/DSQSS/dsqss-1.1.16/bin
@@ -294,4 +294,4 @@ run.sh :B1キューを用いて4並列計算をおこなう場合の例
  mpijob /opt/nano/DSQSS/dsqss-1.1.16/bin/dla qmc.inp
 
 
- $ bsub < run.sh
+ $ bsub < run.sh -->
