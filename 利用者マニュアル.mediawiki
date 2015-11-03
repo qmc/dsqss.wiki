@@ -12,5 +12,5 @@
 
 == [[参考文献|参考文献]] ==
 
-== [[付録|html/index.html]] ==
+== [[付録|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]] ==
 
