@@ -90,11 +90,11 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 　物理量計算に関係しないモンテカルロ繰り返し回数<br>
 
 　・モンテカルロ繰り返し回数<br>
-　　・Runtype=0の場合
+　　・Runtype=0, 3の場合
 
 ::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle.png]]
 
-　　・Runtype>0の場合(レプリカ交換)
+　　・Runtype=1, 2の場合(レプリカ交換)
 
 ::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle2.png]]
 
