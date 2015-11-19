@@ -29,18 +29,18 @@
                                 # d 次元立方格子の場合は，
                                 #「通常の」１スピンあたりの磁場は 2dF になる．
  $ dla_alg                      # ハミルトニアンから，アルゴリズム生成．
- $ lattgene 1 2 1.0             # 格子生成．パラメータは次元（D），サイズ（L），逆温度（\beta）の順．
+ $ lattgene 1 2 1.0             # 格子生成．パラメータは
+　　　　　　　　　　　　　　　　　 # 次元（D），サイズ（L），逆温度（\beta）の順．
  $ mpirun -np 1 dla sample.inp  # 並列度１で実行．
 
 対話形式スクリプトの使用例 :
 
  $ inpgene
-   定義生成ファイルと入力ファイルの作成を対話形式で実行できます。
+   #定義生成ファイルと入力ファイルの作成を対話形式で実行できます。
 
 出力ファイル（sample.log.000）例:
 
- C This is DSQSS ver.1.1
-
+ C This is DSQSS ver.1.1.17
  P D       =            1                         # 次元
  P L       =            2                         # １辺の長さ
  P BETA    =       1.0000000000000000             # 逆温度
@@ -80,21 +80,21 @@ DSQSSでは、磁場と逆温度のパラメータを対象としレプリカ交
 
 定義ファイル生成例 :
  
- $ $INSTALL_DIR/bin/lattgene 1 4 0.1
+ $ lattgene 1 4 0.1
   # === レプリカ０ ===
- $ $INSTALL_DIR/bin/hamgen_H 1 1.0 0.4
- $ $INSTALL_DIR/bin/dla_alg
+ $ hamgen_H 1 1.0 0.4
+ $ dla_alg
  $ mv algorithm.xml 0.xml
   
   # === レプリカ１ ===
- $ $INSTALL_DIR/bin/hamgen_H 1 1.0 0.42
- $ $INSTALL_DIR/bin/dla_alg
+ $ hamgen_H 1 1.0 0.42
+ $ dla_alg
  $ mv algorithm.xml 1.xml
      .
      .
    # === レプリカ７ ===
- $ $INSTALL_DIR/bin/exact_H 1 1.0 0.54
- $ $INSTALL_DIR/bin/dla_alg
+ $ exact_H 1 1.0 0.54
+ $ dla_alg
  $ mv algorithm.xml 7.xml
  
   # === ダミーファイルの作成 ===
@@ -127,19 +127,13 @@ DSQSSでは、磁場と逆温度のパラメータを対象としレプリカ交
 
 計算実行例 :
 
- $ mpirun -np 8 $INSTALL_DIR/dla qmc.inp
+ $ mpirun -np 8 dla qmc.inp
    # qmc.log.000-007が生成されます。
 
-サンプルスクリプトの使用例 :
-
- $ $INSTALL_DIR/samp/run_test.sh
-  # mpi,実行モジュールのパス修正が必要です。
-  定義生成ファイルの作成から本計算まで対話形式で実行できます。
 
 計算結果例 : qmc.log.002
 
  C This is DSQSS ver.1.1
- 
  P D       =            1
  P L       =            4
  P BETA    =       0.1000000000000000
@@ -184,10 +178,10 @@ sample-3では逆温度をパラメータとしたレプリカ交換法を用い
 
 定義ファイル生成例 :
 
- $ $INSTALL_DIR/hamgen_H 1 1.0 0.4
- $ $INSTALL_DIR/dla_alg
+ $ hamgen_H 1 1.0 0.4
+ $ dla_alg
      # algorithm.xmlが生成されます。
- $ $INSTALL_DIR/lattgene 1 4 0.1(注)
+ $ lattgene 1 4 0.1(注)
      # (注)Tの値は計算制御ファイルで与えるので、ここでは任意の値で構いません。
      # lattice.xmlが生成されます。
 
@@ -218,15 +212,9 @@ sample-3では逆温度をパラメータとしたレプリカ交換法を用い
 
 計算実行例 :
 
- $ mpirun -np 8 $INSTALL_DIR/dla qmc.inp
+ $ mpirun -np 8 dla qmc.inp
    # qmc.log.000-007が生成されます。
 
-
-サンプルスクリプトの使用例 :
-
- $ $INSTALL_DIR/samp/run_test.sh
-  # mpi,実行モジュールのパス修正が必要です。
-  定義生成ファイルの作成から本計算まで対話形式で実行できます。
 
 計算結果例 : qmc.log.006
 
@@ -279,8 +267,8 @@ DSQSSは物性研スパコンにあらかじめインストールされていま
  
  $ bsub -q i32 -n 1 -W 1 mpijob $DSQSS_PATH/dla qmc.inp>qmc.log
  # 並列数4で実行。詳細情報はシステムBの利用マニュアルを参照してください。
-
-=== sample5 物性研システムBでの利用方法（バッチジョブとして実行する場合）===
+ -->
+<!-- === sample5 物性研システムBでの利用方法（バッチジョブとして実行する場合）===
 システムBでキューを用いてバッチ処理をおこなう場合は、次のようなbsubスクリプトを作成し、bsubに投入してください。
 
 run.sh :B1キューを用いて4並列計算をおこなう場合の例
