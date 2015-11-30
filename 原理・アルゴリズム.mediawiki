@@ -75,7 +75,7 @@ on-the-fly バーテックス法では，（２）のみである．
 
 である．ここで， は任意に選ぶことのできるすべての生成消滅過程に共通の定数である．DSQSS では，標準として， ''P''<sub>annihilate</sub>=1'' ととり，
 
-[[http://latex.codecogs.com/gif.latex?p_{%5cmbox{create}}=%5cleft%7c%5clangle S_{i}(%5ctau)%7c{Q_{i}%7cS_{i}^{%5cprime}(%5ctau)%5crangle %5cright%7c^{2}/max%5cleft%7c%5clangle S_{i}(%5ctau)%7c{Q_{i}%7cS_{i}^{%5cprime}(%5ctau)%5crangle %5cright%7c^{2}%gif]]
+[[http://latex.codecogs.com/gif.latex?p_{%5cmbox{create}}=%5cleft%7c%5clangle S_{i}(%5ctau)%7c{Q_{i}%7cS_{i}^{%5cprime}(%5ctau)%5crangle %5cright%7c^{2}/%5cmax%5cleft%7c%5clangle S_{i}(%5ctau)%7c{Q_{i}%7cS_{i}^{%5cprime}(%5ctau)%5crangle %5cright%7c^{2}%gif]]
 
 とすることで詳細釣り合いをみたしているが, ''algorithm.xml'' を ''dla_alg'' を使わずにユーザが独自に編集することによって，ユーザの指定した生成消滅確率でシミュレーションを行うことも可能である.
 
