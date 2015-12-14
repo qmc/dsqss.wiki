@@ -1,6 +1,6 @@
-== [[Home|Home]] ==
+=== [[Home|Home]] ===
 
-== [[利用者マニュアル|利用者マニュアル]] ==
+=== [[利用者マニュアル|利用者マニュアル]] ===
 
 * [[概要|概要]] 
 
@@ -16,10 +16,10 @@
 
 * [[付録|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]]
 
-== チュートリアル ==
+=== チュートリアル ===
 
 *  [[DSQSS Tutorial (in English)|DSQSS_tutorial.v1.1.0.pdf]]
 
-== 講習会 ==
+=== 講習会 ===
 * [[講習会|お知らせ、資料など]]
 
