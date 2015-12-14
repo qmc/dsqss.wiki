@@ -5,7 +5,7 @@
 
 *  開催日：２０１５年１２月１日
 
-*  場所  ：東京大学物性研究所
+*  場所  　：東京大学物性研究所
 
 *  使用計算機システム：[[CMSI PCクラスター "psi"|http://www.cms-initiative.jp/ja/research-support/supercomputing-support/psi]]
 
