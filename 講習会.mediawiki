@@ -7,8 +7,7 @@
 
 * 場所：東京大学物性研究所
 
-* 使用計算機システム：CMSI PCクラスター　"psi"
-http://www.cms-initiative.jp/ja/research-support/supercomputing-support/psi
+* 使用計算機システム：CMSI PCクラスター　"[[psi|http://www.cms-initiative.jp/ja/research-support/supercomputing-support/psi]]"
 
 * 講習会資料 (DSQSSマニュアル)
 
