@@ -3,13 +3,16 @@
 
 === 第一回講習会 ===
 
-* 開催日：２０１５年１２月１日
+*  開催日：２０１５年１２月１日
 
-* 場所：東京大学物性研究所
+*  場所：東京大学物性研究所
 
-* 使用計算機システム：[[CMSI PCクラスター "psi"|http://www.cms-initiative.jp/ja/research-support/supercomputing-support/psi]]
+*  使用計算機システム：[[CMSI PCクラスター "psi"|http://www.cms-initiative.jp/ja/research-support/supercomputing-support/psi]]
 
-* 講習会資料 (DSQSSマニュアル)
+*  講習会資料 
 
-*　チュートリアル
+**  DSQSSマニュアル
+
+**  DSQSSチュートリアル
+
 ※チュートリアルはあくまでpsiでの実行を想定した資料であり、その他のシステムでも同様に動くかは無保証であることに注意してください。
