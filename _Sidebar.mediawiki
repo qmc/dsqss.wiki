@@ -18,4 +18,4 @@
 
 == [[講習会|講習会]] ==
 *  [[お知らせ等|講習会.mediawiki]]
-*  [[DSQSS Tutorial Ver.1.1.0 (in English)|DSQSS_tutorial.v1.1.0.pdf]]
+*  [[DSQSS Tutorial (in English)|DSQSS_tutorial.v1.1.0.pdf]]
