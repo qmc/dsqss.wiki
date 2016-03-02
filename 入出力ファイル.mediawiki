@@ -187,7 +187,7 @@
  I [the maximum number of vertices]          = 9
  I [the maximum number of reg. vertex info.] = 3
  
-*出力される物理量の定義
+*出力量の定義
 ::物理量値、統計誤差の順で表示されます。
 
 [[http://latex.codecogs.com/gif.latex?%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
