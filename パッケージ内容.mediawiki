@@ -51,8 +51,15 @@ dsqss-1.1は磁場、逆温度によるレプリカ交換法を用いた拡張�
 ==== merge.pl ====
 merge.plは計算結果を解析するツールです。各物理量の平均値、統計誤差等を求めることができます。 複数ある [計算結果ファイル名.ランク番号] の [計算結果ファイル名] を引数として与えます。
 
- $ tool/merge.pl qmc.log
+ $ $INSTALL_DIR/bin/merge.pl qmc.log
  #複数のqmc.log.xxxをマージしたqmc.logが生成されます。
+
 
 ==== plot.pl ====
 gnuplotでの描画ツールです。
+
+
+==== inpgene ====
+対話形式で上述の入力ファイル一式を作成できます。
+
+ $ $INSTALL_DIR/bin/inpgene 
