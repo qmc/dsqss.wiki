@@ -53,3 +53,6 @@ merge.plは計算結果を解析するツールです。各物理量の平均値
 
  $ tool/merge.pl qmc.log
  #複数のqmc.log.xxxをマージしたqmc.logが生成されます。
+
+==== plot.pl ====
+gnuplotでの描画ツールです。
