@@ -11,7 +11,7 @@ dsqss-1.1は磁場、逆温度によるレプリカ交換法を用いた拡張�
 
 ==== hamgen_H ====
 
-ハミルトニアン定義ファイルを生成するためのプログラムです。 次の3種類のパラメータを入力値とし、ハミルトニアン定義ファイル hamiltonian.xml を生成します。
+ハイゼンベルク模型のハミルトニアン定義ファイルを生成するためのサンプルプログラムがデフォルトで用意してあります。 次の3種類のパラメータを入力値とし、'''dla_alg'''への入力ファイル hamiltonian.xml を生成します。
 *M [int]
 ::The number of bosons on each site. ( M=1,2,3 ... for S=1/2,1,3/2 ... ) 
 *J [double]
@@ -24,13 +24,13 @@ dsqss-1.1は磁場、逆温度によるレプリカ交換法を用いた拡張�
 
 ==== dla_alg ====
 アルゴリズム定義ファイルを生成するためのプログラムです。
-hamgen_Hで生成されたhamiltonian.xmlを入力とし、アルゴリズム定義ファイル algorithm.xml を生成します。
+ハミルトニアン定義ファイルhamiltonian.xmlを入力とし、アルゴリズム定義ファイル algorithm.xml を生成します。
 
  $ $INSTALL_DIR/bin/dla_alg
  #algorithm.xmlが生成されます。
 
 ==== lattgene ====
-格子定義ファイルを生成するためのプログラムです。 次の3種類のパラメータを入力値とし、格子生成ファイル lattice.xml を生成します。
+超立方格子の格子定義ファイルを生成するためのサンプルプログラムです。 次の3種類のパラメータを入力値とし、格子生成ファイル lattice.xml を生成します。
 *D [int]
 ::The number of dimension
 *L [int]
