@@ -190,12 +190,14 @@
 *出力量の定義
 ::物理量値、統計誤差の順で表示されます。
 
-::平均バーテックス数
+平均バーテックス数
 [[http://latex.codecogs.com/gif.latex?%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
 
+エネルギー密度
 [[http://latex.codecogs.com/gif.latex?%5cmbox{ene}%5cequiv {%5cleft( {E_{0} -T%5cleft%5clangle {N_{v} } %5cright%5crangle } %5cright)} /V %gif]]
 </math>
 
+平均ワーム長
 [[http://latex.codecogs.com/gif.latex?%5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
 
 [[http://latex.codecogs.com/gif.latex? %5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
