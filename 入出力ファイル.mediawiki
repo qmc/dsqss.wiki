@@ -192,13 +192,15 @@
 
 平均バーテックス数<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
+<br/>
 
 エネルギー密度<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{ene}%5cequiv {%5cleft( {E_{0} -T%5cleft%5clangle {N_{v} } %5cright%5crangle } %5cright)} /V %gif]]
-</math>
+<br/>
 
 平均ワーム長<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
+<br/>
 
 感受率<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmx}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{x}({%5cbf 0}) %5cright)^2  %5cright%5crangle / (V%5cbeta^2) %gif]]
@@ -212,11 +214,11 @@
 [[http://latex.codecogs.com/gif.latex? %5cmbox{bmzu}%5cequiv %5cleft%5clangle %5ctilde M^z({%5cbf 0}) %5cright%5crangle /(V%5cbeta) %gif]]
 <br/>
 
-構造因子(uniform)
+構造因子(uniform)<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{smzu}%5cequiv %5cleft%5clangle %5cleft( M^{z}({%5cbf 0}) %5cright)^2 %5cright%5crangle /V %gif]]
 <br/>
 
-帯磁率（uniform）
+帯磁率（uniform）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmzu}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf 0}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
 <br/>
 
@@ -228,11 +230,11 @@
 [[http://latex.codecogs.com/gif.latex? %5cmbox{bmzs}%5cequiv %5cleft%5clangle %5ctilde M^z({%5cbf %5cpi}) %5cright%5crangle /(V%5cbeta) %gif]]
 <br/>
 
-構造因子(staggered)
+構造因子(staggered)<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{smzs}%5cequiv %5cleft%5clangle %5cleft( M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /V %gif]]
 <br/>
 
-帯磁率（staggered）
+帯磁率（staggered）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmzs}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
 <br/>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{cov}%5cequiv %5cleft%5clangle %5cmbox{``coverage of worm paths''}%5cright%5crangle %5cequiv N_{CYC} %5ctimes %5cleft[ {%5cmbox{len}} %5cright]/V/%5cbeta %gif]]
