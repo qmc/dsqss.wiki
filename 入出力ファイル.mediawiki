@@ -200,23 +200,39 @@
 平均ワーム長<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
 
-横磁場感受率<br>
+感受率<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmx}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{x}({%5cbf 0}) %5cright)^2  %5cright%5crangle / (V%5cbeta^2) %gif]]
 <br/>
+
+磁化（uniform, τ=0）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{amzu}%5cequiv %5cleft%5clangle M^z({%5cbf 0}) %5cright%5crangle /V %gif]]
 <br/>
+
+磁化（uniform, τ積分値）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{bmzu}%5cequiv %5cleft%5clangle %5ctilde M^z({%5cbf 0}) %5cright%5crangle /(V%5cbeta) %gif]]
 <br/>
+
+構造因子(uniform)
 [[http://latex.codecogs.com/gif.latex? %5cmbox{smzu}%5cequiv %5cleft%5clangle %5cleft( M^{z}({%5cbf 0}) %5cright)^2 %5cright%5crangle /V %gif]]
 <br/>
+
+帯磁率（uniform）
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmzu}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf 0}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
 <br/>
+
+磁化（staggered, τ=0）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{amzs}%5cequiv %5cleft%5clangle M^z({%5cbf %5cpi}) %5cright%5crangle /V %gif]]
 <br/>
+
+磁化（staggered, τ積分値）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{bmzs}%5cequiv %5cleft%5clangle %5ctilde M^z({%5cbf %5cpi}) %5cright%5crangle /(V%5cbeta) %gif]]
 <br/>
+
+構造因子(staggered)
 [[http://latex.codecogs.com/gif.latex? %5cmbox{smzs}%5cequiv %5cleft%5clangle %5cleft( M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /V %gif]]
 <br/>
+
+帯磁率（staggered）
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmzs}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
 <br/>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{cov}%5cequiv %5cleft%5clangle %5cmbox{``coverage of worm paths''}%5cright%5crangle %5cequiv N_{CYC} %5ctimes %5cleft[ {%5cmbox{len}} %5cright]/V/%5cbeta %gif]]
