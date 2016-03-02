@@ -153,7 +153,7 @@
 計算できる物理量は'''measure_specific.h'''及び'''measure_specific.cc'''を編集することでユーザーが自由に定義できます。
 ここではデフォルトのmeasure_specificに実装されている物理量について説明します。
 
-*出力パラメタ
+*出力される物理量の定義
 ::物理量値、統計誤差の順で表示されます。
 
 [[http://latex.codecogs.com/gif.latex?%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
