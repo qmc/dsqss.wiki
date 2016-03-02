@@ -190,18 +190,17 @@
 *出力量の定義
 ::物理量値、統計誤差の順で表示されます。
 
-平均バーテックス数
+平均バーテックス数<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{anv}%5cequiv {%5cleft%5clangle {N_{v} } %5cright%5crangle } /V %gif]]
 
-エネルギー密度
+エネルギー密度<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{ene}%5cequiv {%5cleft( {E_{0} -T%5cleft%5clangle {N_{v} } %5cright%5crangle } %5cright)} /V %gif]]
 </math>
 
-平均ワーム長
+平均ワーム長<br>
 [[http://latex.codecogs.com/gif.latex?%5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
 
-[[http://latex.codecogs.com/gif.latex? %5cmbox{len} %5cequiv %5cleft%5clangle {%5cmbox{``average length of worm paths''}} %5cright%5crangle %gif]]
-<br/>
+横磁場感受率<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmx}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{x}({%5cbf 0}) %5cright)^2  %5cright%5crangle / (V%5cbeta^2) %gif]]
 <br/>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{amzu}%5cequiv %5cleft%5clangle M^z({%5cbf 0}) %5cright%5crangle /V %gif]]
