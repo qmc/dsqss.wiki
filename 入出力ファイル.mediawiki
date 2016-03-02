@@ -237,6 +237,8 @@
 帯磁率（staggered）<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{xmzs}%5cequiv %5cleft%5clangle %5cleft( %5ctilde M^{z}({%5cbf %5cpi}) %5cright)^2 %5cright%5crangle /(V%5cbeta^2) %gif]]
 <br/>
+
+<br>
 [[http://latex.codecogs.com/gif.latex? %5cmbox{cov}%5cequiv %5cleft%5clangle %5cmbox{``coverage of worm paths''}%5cright%5crangle %5cequiv N_{CYC} %5ctimes %5cleft[ {%5cmbox{len}} %5cright]/V/%5cbeta %gif]]
 <br/>
 
