@@ -5,7 +5,7 @@
 
 の形式をもつ．つまり，格子ファイルの中身は，
 
-:&lt;Lattice>&gt;
+:&lt;Lattice&gt;
 :&lt;''element_name_1'' ''attribute''=''value_1''&gt; ''content_1'' &lt;&frasl; ''element_name''&gt;
 :&lt;''element_name_2'' ''attribute''=''value_2''&gt; ''content_2'' &lt;&frasl; ''element_name''&gt;
 :&lt;''element_name_3'' ''attribute''=''value_2''&gt; ''content_3'' &lt;&frasl; ''element_name''&gt;
@@ -20,12 +20,12 @@
 省略可．内容は無視される．任意のコメント．
 
 ;Dimension
-格子の次元．<br>
+１以上の整数値．格子の次元．<br>
 :例: &lt;Dimension&gt 2 &lt&frasl;Dimension&gt; # 2次元系
 
 ;LinearSize
-格子のサイズ．<br>
-:例: &lt;LinearSize&gt; 3 4 &lt;&frasl;LinearSize&gt; # ２次元で，第１次元方向が２，第２次元方向が３の大きさ．
+１以上の整数値を ''Dimension'' の個数だけスペースで区切って並べたもの．格子のサイズ．<br>
+:例: &lt;LinearSize&gt; 3 4 &lt;&frasl;LinearSize&gt; # ２次元の場合．第１次元方向が２，第２次元方向が３の大きさ．
 
 ;Beta
 逆温度．
