@@ -51,7 +51,7 @@ double 型．逆温度．
 相互作用の種類数．
 
 ;S
-サイト．
+１つのサイトの情報を指定．
 この要素名をもつ要素は要素 ''NumberOfSites'' の値の数だけなければならない．
 この要素は「サイト番号」，「サイトタイプ」，「測定タイプ」の３つを指定するために，
 要素の内容は，これら３つの整数値をスペースで区切ったものである．
@@ -61,7 +61,7 @@ double 型．逆温度．
 :# サイト番号が３のサイトはサイトタイプが０で，測定タイプは１である．
 
 ;I
-相互作用．
+１つの相互作用の情報を指定．
 この要素名をもつ要素は要素 ''NumberOfInteractions'' の値の数だけなければならない．
 この要素は「相互作用番号」，「相互作用タイプ」，「相互作用サイト数」，「相互作用サイト」を指定するために，
 要素の内容は，これら（相互作用サイト数）＋３個の整数値をスペースで区切ったものである．
@@ -72,64 +72,60 @@ double 型．逆温度．
 
 < 格子ファイルの中身の例 ><br>
 
-<pre>
-
-<LATTICE>
-<Comment>
+&lt;LATTICE&gt;
+&lt;Comment&gt;
  2-dimension square lattice
-< /Comment>
+&lt; &frasl;Comment&gt;
  
-<Dimension> 2 < /Dimension><br>
-<LinearSize> 3 4 < /LinearSize>
-<Beta> 1 </Beta>
-<NumberOfCells> 12 </NumberOfCells>
-<NumberOfSites> 12 </NumberOfSites>
-<NumberOfInteractions> 24 </NumberOfInteractions>
-<NumberOfSiteTypes> 1 </NumberOfSiteTypes>
-<NumberOfInteractionTypes> 1 </NumberOfInteractionTypes>
+&lt;Dimension&gt; 2 &lt; &frasl;Dimension&gt;&lt;br&gt;
+&lt;LinearSize&gt; 3 4 &lt; &frasl;LinearSize&gt;
+&lt;Beta&gt; 1 &lt;&frasl;Beta&gt;
+&lt;NumberOfCells&gt; 12 &lt;&frasl;NumberOfCells&gt;
+&lt;NumberOfSites&gt; 12 &lt;&frasl;NumberOfSites&gt;
+&lt;NumberOfInteractions&gt; 24 &lt;&frasl;NumberOfInteractions&gt;
+&lt;NumberOfSiteTypes&gt; 1 &lt;&frasl;NumberOfSiteTypes&gt;
+&lt;NumberOfInteractionTypes&gt; 1 &lt;&frasl;NumberOfInteractionTypes&gt;
 
-<!-- <S> [id] [stype] [mtype] </S> --> 
+&lt;!-- &lt;S&gt; [id] [stype] [mtype] &lt;&frasl;S&gt; --&gt; 
 
-<S> 0 0 0 </S>
-<S> 1 0 1 </S>
-<S> 2 0 0 </S>
-<S> 3 0 1 </S>
-<S> 4 0 0 </S>
-<S> 5 0 1 </S>
-<S> 6 0 0 </S>
-<S> 7 0 1 </S>
-<S> 8 0 0 </S>
-<S> 9 0 1 </S>
-<S> 10 0 0 </S>
-<S> 11 0 1 </S>
+&lt;S&gt; 0 0 0 &lt;&frasl;S&gt;
+&lt;S&gt; 1 0 1 &lt;&frasl;S&gt;
+&lt;S&gt; 2 0 0 &lt;&frasl;S&gt;
+&lt;S&gt; 3 0 1 &lt;&frasl;S&gt;
+&lt;S&gt; 4 0 0 &lt;&frasl;S&gt;
+&lt;S&gt; 5 0 1 &lt;&frasl;S&gt;
+&lt;S&gt; 6 0 0 &lt;&frasl;S&gt;
+&lt;S&gt; 7 0 1 &lt;&frasl;S&gt;
+&lt;S&gt; 8 0 0 &lt;&frasl;S&gt;
+&lt;S&gt; 9 0 1 &lt;&frasl;S&gt;
+&lt;S&gt; 10 0 0 &lt;&frasl;S&gt;
+&lt;S&gt; 11 0 1 &lt;&frasl;S&gt;
 
-<!-- <I> [id] [itype] [nbody] [s0] [s1] ... </I> --> 
+&lt;!-- &lt;I&gt; [id] [itype] [nbody] [s0] [s1] ... &lt;&frasl;I&gt; --&gt; 
 
-<I> 0 0 2 0 1 </I>
-<I> 1 0 2 0 3 </I>
-<I> 2 0 2 1 2 </I>
-<I> 3 0 2 1 4 </I>
-<I> 4 0 2 2 0 </I>
-<I> 5 0 2 2 5 </I>
-<I> 6 0 2 3 4 </I>
-<I> 7 0 2 3 6 </I>
-<I> 8 0 2 4 5 </I>
-<I> 9 0 2 4 7 </I>
-<I> 10 0 2 5 3 </I>
-<I> 11 0 2 5 8 </I>
-<I> 12 0 2 6 7 </I>
-<I> 13 0 2 6 9 </I>
-<I> 14 0 2 7 8 </I>
-<I> 15 0 2 7 10 </I>
-<I> 16 0 2 8 6 </I>
-<I> 17 0 2 8 11 </I>
-<I> 18 0 2 9 10 </I>
-<I> 19 0 2 9 0 </I>
-<I> 20 0 2 10 11 </I>
-<I> 21 0 2 10 1 </I>
-<I> 22 0 2 11 9 </I>
-<I> 23 0 2 11 2 </I>
+&lt;I&gt; 0 0 2 0 1 &lt;&frasl;I&gt;
+&lt;I&gt; 1 0 2 0 3 &lt;&frasl;I&gt;
+&lt;I&gt; 2 0 2 1 2 &lt;&frasl;I&gt;
+&lt;I&gt; 3 0 2 1 4 &lt;&frasl;I&gt;
+&lt;I&gt; 4 0 2 2 0 &lt;&frasl;I&gt;
+&lt;I&gt; 5 0 2 2 5 &lt;&frasl;I&gt;
+&lt;I&gt; 6 0 2 3 4 &lt;&frasl;I&gt;
+&lt;I&gt; 7 0 2 3 6 &lt;&frasl;I&gt;
+&lt;I&gt; 8 0 2 4 5 &lt;&frasl;I&gt;
+&lt;I&gt; 9 0 2 4 7 &lt;&frasl;I&gt;
+&lt;I&gt; 10 0 2 5 3 &lt;&frasl;I&gt;
+&lt;I&gt; 11 0 2 5 8 &lt;&frasl;I&gt;
+&lt;I&gt; 12 0 2 6 7 &lt;&frasl;I&gt;
+&lt;I&gt; 13 0 2 6 9 &lt;&frasl;I&gt;
+&lt;I&gt; 14 0 2 7 8 &lt;&frasl;I&gt;
+&lt;I&gt; 15 0 2 7 10 &lt;&frasl;I&gt;
+&lt;I&gt; 16 0 2 8 6 &lt;&frasl;I&gt;
+&lt;I&gt; 17 0 2 8 11 &lt;&frasl;I&gt;
+&lt;I&gt; 18 0 2 9 10 &lt;&frasl;I&gt;
+&lt;I&gt; 19 0 2 9 0 &lt;&frasl;I&gt;
+&lt;I&gt; 20 0 2 10 11 &lt;&frasl;I&gt;
+&lt;I&gt; 21 0 2 10 1 &lt;&frasl;I&gt;
+&lt;I&gt; 22 0 2 11 9 &lt;&frasl;I&gt;
+&lt;I&gt; 23 0 2 11 2 &lt;&frasl;I&gt;
 
-</LATTICE>
-
-</pre>
+&lt;&frasl;LATTICE&gt;
