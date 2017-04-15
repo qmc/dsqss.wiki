@@ -58,7 +58,8 @@
 
 < 格子ファイルの中身の例 ><br>
 
-<verbatim>
+<nowiki>
+
 <LATTICE>
 <Comment><br>
  2-dimension square lattice<br>
@@ -116,4 +117,6 @@
 <I> 23 0 2 11 2 </I>
 
 </LATTICE>
-</verbatim>
+
+</nowiki>
+
