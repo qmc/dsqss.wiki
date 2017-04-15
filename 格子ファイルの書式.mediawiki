@@ -6,6 +6,8 @@
 :&lt;''element_name'' ''attribute''=''value''&gt; ''content'' &lt;&frasl; ''element_name''&gt;
 
 の形式をもつ．つまり，格子ファイルの中身は，
+<br>
+<br>
 
 :&lt;Lattice&gt;
 :&lt;''element_name_1'' ''attribute''=''value_1''&gt; ''content_1'' &lt;&frasl; ''element_name''&gt;
