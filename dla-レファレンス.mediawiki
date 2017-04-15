@@ -86,10 +86,6 @@ double 型．runtype!=2の時，無視される．runtype=2 の時，省略不�
 
 <br>
 < ''input_file'' のサンプル >
-<br>
-
- # == RUNTYPE ==
- runtype = 0 # must be specified
  
  # == PARAMETER ==
  nmcse   = 100
@@ -100,6 +96,9 @@ double 型．runtype!=2の時，無視される．runtype=2 の時，省略不�
  nvermax = 10000
  nsegmax = 10000
  
+ # == RUNTYPE ==
+ runtype = 0 # must be specified
+
  # == INPUT_FILE ==
  algfile = algorithm.xml
  latfile = lattice.xml
