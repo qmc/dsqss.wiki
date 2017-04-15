@@ -1,5 +1,5 @@
 ==dla==
-dla は dsqss のシリアルモードの核になるアプリケーションです．実行形式は
+dla は dsqss の核になるアプリケーションです．実行形式は
 
 :''mpiexec'' dla ''input_file''
 
