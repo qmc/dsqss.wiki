@@ -63,10 +63,10 @@
 <LATTICE>
 <Comment>
  2-dimension square lattice
-</ Comment>
+< /Comment>
  
-<Dimension> 2 </ Dimension><br>
-<LinearSize> 3 4 </ LinearSize>
+<Dimension> 2 < /Dimension><br>
+<LinearSize> 3 4 < /LinearSize>
 <Beta> 1 </Beta>
 <NumberOfCells> 12 </NumberOfCells>
 <NumberOfSites> 12 </NumberOfSites>
