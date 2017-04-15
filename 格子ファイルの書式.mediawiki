@@ -2,7 +2,7 @@
 格子ファイルは xml ライクな形式で記述される．
 つまり，格子ファイルを記述するファイルは要素名，属性，内容からなる
 
-<''element_name'' ''attribute''=''value''> ''content'' </ ''element_name'' >
+<''element_name'' ''attribute''=''value''> ''content'' < / ''element_name'' >
 
 の形式をもった要素からなる．
 
