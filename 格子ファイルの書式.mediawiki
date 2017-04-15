@@ -1,5 +1,7 @@
 このページでは，格子ファイル（[[dla レファレンス|dla]] の ''latfile'' パラメータによって指定されるファイル）の書式について説明する．
-格子ファイルは xml ライクな形式で記述され，要素名 Lattice の要素１つからなり，他の情報はすべてこの Lattice 要素の中のサブ要素として記述される．各サブ要素は，要素名（''element_name''），属性（''attribute''），内容（''content''）によって
+格子ファイルは xml ライクな形式で記述されるテキストファイルであり，要素名 Lattice の要素１つからなる．
+他の情報はすべてこの Lattice 要素の中のサブ要素として記述される．
+各サブ要素は，要素名（''element_name''），属性（''attribute''），内容（''content''）によって
 
 :&lt;''element_name'' ''attribute''=''value''&gt; ''content'' &lt;&frasl; ''element_name''&gt;
 
@@ -11,7 +13,7 @@
 :&lt;''element_name_3'' ''attribute''=''value_3''&gt; ''content_3'' &lt;&frasl; ''element_name''&gt;
 :&lt;&frasl;Lattice&gt;
 
-の形になる．以下，指定可能な要素名ごとに指定可能な内容と意味を説明する．
+の形になる．以下，指定可能な要素名ごとに指定可能な内容とその意味を説明する．（ほとんどの要素は属性を持たず内容だけを持つ．）
 
 ;Lattice
 ファイル全体の要素名．すべての要素はこの要素の中のサブ要素として記述される．
@@ -24,17 +26,18 @@
 :例: &lt;Dimension&gt 2 &lt&frasl;Dimension&gt; # 2次元系
 
 ;LinearSize
-１以上の整数値を ''Dimension'' の個数だけスペースで区切って並べたもの．格子のサイズ．<br>
+１以上の整数値を ''Dimension'' の個数だけスペースで区切って並べたもの．格子のサイズをセルを単位として指定．<br>
 :例: &lt;LinearSize&gt; 3 4 &lt;&frasl;LinearSize&gt; # ２次元の場合．第１次元方向が２，第２次元方向が３の大きさ．
 
 ;Beta
-逆温度．
+double 型．逆温度．
 
 ;NumberOfCells
-ユニットセルの総数．
+''LinearSize'' で指定した各次元方向のサイズの積に等しい数を指定．ユニットセルの総数．
+:例: &lt;NumberOfCells&gt;　12 &lt;&frasl;NumberOfCells&gt; 
 
 ;NumberOfSites
-サイトの総数
+サイトの総数を指定．
 
 ;NumberOfInteractions
 相互作用項の総数
