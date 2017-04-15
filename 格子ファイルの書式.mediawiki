@@ -72,12 +72,12 @@ double 型．逆温度．
 
 < 格子ファイルの中身の例 ><br>
 
-&lt;LATTICE&gt;
-&lt;Comment&gt;
- 2-dimension square lattice
-&lt; &frasl;Comment&gt;
- 
-&lt;Dimension&gt; 2 &lt; &frasl;Dimension&gt;&lt;br&gt;
+:&lt;LATTICE&gt;
+:&lt;Comment&gt;
+: 2-dimension square lattice
+:&lt; &frasl;Comment&gt;
+: 
+:&lt;Dimension&gt; 2 &lt; &frasl;Dimension&gt;&lt;br&gt;
 &lt;LinearSize&gt; 3 4 &lt; &frasl;LinearSize&gt;
 &lt;Beta&gt; 1 &lt;&frasl;Beta&gt;
 &lt;NumberOfCells&gt; 12 &lt;&frasl;NumberOfCells&gt;
