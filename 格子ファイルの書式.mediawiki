@@ -81,9 +81,9 @@ double 型．逆温度．
 :&lt;Dimension&gt; 2 &lt; &frasl;Dimension&gt;&lt;br&gt;
 :&lt;LinearSize&gt; 2 3 &lt; &frasl;LinearSize&gt;
 :&lt;Beta&gt; 1 &lt;&frasl;Beta&gt;
-:&lt;NumberOfCells&gt; 12 &lt;&frasl;NumberOfCells&gt;
-:&lt;NumberOfSites&gt; 12 &lt;&frasl;NumberOfSites&gt;
-:&lt;NumberOfInteractions&gt; 24 &lt;&frasl;NumberOfInteractions&gt;
+:&lt;NumberOfCells&gt; 6 &lt;&frasl;NumberOfCells&gt;
+:&lt;NumberOfSites&gt; 6 &lt;&frasl;NumberOfSites&gt;
+:&lt;NumberOfInteractions&gt; 12 &lt;&frasl;NumberOfInteractions&gt;
 :&lt;NumberOfSiteTypes&gt; 1 &lt;&frasl;NumberOfSiteTypes&gt;
 :&lt;NumberOfInteractionTypes&gt; 1 &lt;&frasl;NumberOfInteractionTypes&gt;
 :
