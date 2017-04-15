@@ -1,9 +1,9 @@
 このページでは，[[dla レファレンス|dla]] が読み込む格子ファイルの書式について説明する．
 格子ファイルは xml ライクな形式で記述される．
-つまり，格子ファイルを記述するファイルは要素名（''element_name''），属性（''attribute''），内容（''content''）からなる
+つまり，格子ファイルを記述するファイルは複数の要素からなり，各要素は，要素名（''element_name''），属性（''attribute''），内容（''content''）によって
 
-<''element_name'' ''attribute''=''value''> ''content'' < / ''element_name'' >
+ <''element_name'' ''attribute''=''value''> ''content'' < / ''element_name'' >
 
-の形式をもった要素からなる．
+の形式をもつ．
 
 
