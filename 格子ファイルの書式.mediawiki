@@ -10,10 +10,11 @@
 ファイル全体の要素名．
 
 ;Comment
-省略可．無視される．任意のコメント．
+省略可．内容は無視される．任意のコメント．
 
 ;Dimension
 格子の次元．
+ <Dimension> 1 </Dimension> # 1次元系
 
 ;LinearSize
 格子のサイズ
