@@ -1,7 +1,11 @@
 dla は dsqss のシリアルモードの核になるアプリケーションです．実行形式は
 
 
-*** _mpi_run_ dla _input_file_
+*** 
+_mpi_run_ dla _input_file_
+
+***
+
 
 です．
 
