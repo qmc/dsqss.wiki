@@ -14,11 +14,11 @@
 
 ;Dimension
 格子の次元．<br>
-例: <Dimension> 2 < &frasl; Dimension> # 2次元系
+:例: &lt;Dimension&gt 2 &lt&frasl;Dimension&gt; # 2次元系
 
 ;LinearSize
 格子のサイズ．<br>
-例: <LinearSize> 3 4 </LinearSize> # ２次元で，第１次元方向が２，第２次元方向が３の大きさ．
+:例: &lt;LinearSize&gt; 3 4 &lt;&frasl;LinearSize&gt; # ２次元で，第１次元方向が２，第２次元方向が３の大きさ．
 
 ;Beta
 逆温度．
