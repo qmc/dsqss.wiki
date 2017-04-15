@@ -86,6 +86,7 @@ double 型．runtype!=2の時，無視される．runtype=2 の時，省略不�
 
 <br>
 < ''input_file'' のサンプル >
+ 
  # == RUNTYPE ==
  runtype = 0 # must be specified
  
