@@ -17,7 +17,87 @@ mpi を起動するためのコマンドで，通常は mpiexec ですが環境�
 
 の形式です．1行の文字数は最大256でなければなりません．空行，空白は無視されます．ファイル名以外の大文字，小文字を区別しません．各行のなかで“#”以降の文字列は無視されます．以下は，指定可能な ''parameter name'' のリストです．
 
-モデル情報と格子情報の入力ファイルの形式と意味について説明します．
+*''runtype [int]''
+::計算手法の選択。通常計算では”0”を与えます。<BR>
+　0: 通常計算<br>
+　1: 磁場によるレプリカ交換計算<br>
+　2: 温度によるレプリカ交換計算<br>
+　3: 非自明並列計算<br>
+　レプリカ交換による拡張アンサンブル計算の詳細については、 計算例 を参照してください。<br>
+　ver. 1.1.17の時点では、非自明並列計算はこちらに説明されている入力形式とは一部異なりますのでご注意ください。<br>
+　指定必須<br>
+
+*''nmcse [int]''
+　ワーム発生数を求めるための試行計算用のモンテカルロ繰り返し回数<br>
+　省略可、デフォルト値 nmcse=1000<br>
+
+*''nmcsd [int]''
+　物理量計算に関係しないモンテカルロ繰り返し回数<br>
+　省略可、デフォルト値 nmcsd=1000<br>
+*''nmcs [int]''
+　物理量計算をおこなうモンテカルロ繰り返し回数<br>
+　省略可、デフォルト値 nmcs=1000<br>
+*''nset [int]''
+　モンテカルロ繰り返し計算のセット数<br>
+　実際の繰り返し回数は、nset* ( nmcsd + nmcs ) となる<br>
+　レプリカ交換計算の時は、最大交換試行回数となる。<br>
+
+　省略可、デフォルト値 nset=10<br>
+　物理量計算に関係しないモンテカルロ繰り返し回数<br>
+
+　・モンテカルロ繰り返し回数<br>
+　　・Runtype=0, 3の場合
+
+::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle.png]]
+
+　　・Runtype=1, 2の場合(レプリカ交換)
+
+::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle2.png]]
+
+*''seed [int]''
+　乱数種番号 <br>
+　省略可、デフォルト値 seed=198212240<br>
+
+*''nvermax [int]''
+　最大バーテックス数<br>
+　省略可、デフォルト値 nvermax=10000<br>
+
+*''nsegmax [int]''
+　最大セグメント数<br>
+　省略可、デフォルト値 nsegmax=10000<br>
+
+*''nrep [int]''
+　レプリカ数<br>
+　runtype>0の時、省略不可<br>
+
+*''vf [double]''
+　磁場の最小値<br>
+　runtype=1の時、省略不可<br>
+
+*''df [double]''
+　各レプリカに割り振る磁場の間隔<br>
+　runtype=1の時、省略不可<br>
+
+*''vb [double]''
+　逆温度(1/T)の最小値<br>
+　runtype=2の時、省略不可<br>
+
+*''db [double]''
+　各レプリカに割り振る逆温度の間隔<br>
+　runtype=2の時、省略不可<br>
+
+*''algfile [char]''
+　アルゴリズム定義ファイル名<br>
+　省略可、デフォルト値 algfile=”algorithm.xml”<br>
+
+*''latfile [char]''
+　格子定義ファイル名<br>
+　省略可、デフォルト値 latfile=”lattice.xml”<br>
+
+*''outfile [char]''
+　計算結果ファイル名
+　省略可、デフォルト値outfile="sample.log"
+
 
 サンプル１:
 # ==== パラメータファイル例  qmc.inp  ====
