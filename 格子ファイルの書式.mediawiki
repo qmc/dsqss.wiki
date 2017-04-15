@@ -1,10 +1,17 @@
-このページでは，[[dla レファレンス|dla]] の ''latfile'' パラメータによって指定される格子ファイルの書式について説明する．
-格子ファイルは xml ライクな形式で記述される．
-つまり，格子ファイルを記述するファイルは複数の要素からなり，各要素は，要素名（''element_name''），属性（''attribute''），内容（''content''）によって
+このページでは，格子ファイル（[[dla レファレンス|dla]] の ''latfile'' パラメータによって指定されるファイル）の書式について説明する．
+格子ファイルは xml ライクな形式で記述され，要素名 Lattice の要素１つからなり，他の情報はすべてこの Lattice 要素の中のサブ要素として記述される．各サブ要素は，要素名（''element_name''），属性（''attribute''），内容（''content''）によって
 
 :&lt;''element_name'' ''attribute''=''value''&gt; ''content'' &lt;&frasl; ''element_name''&gt;
 
-の形式をもつ．
+の形式をもつ．つまり，格子ファイルの中身は，
+
+:&lt;Lattice>&gt;
+:&lt;''element_name_1'' ''attribute''=''value_1''&gt; ''content_1'' &lt;&frasl; ''element_name''&gt;
+:&lt;''element_name_2'' ''attribute''=''value_2''&gt; ''content_2'' &lt;&frasl; ''element_name''&gt;
+:&lt;''element_name_3'' ''attribute''=''value_2''&gt; ''content_3'' &lt;&frasl; ''element_name''&gt;
+:&lt;&frasl;Lattice&gt;
+
+の形になる．以下，指定可能な要素名ごとに指定可能な内容と意味を説明する．
 
 ;Lattice
 ファイル全体の要素名．すべての要素はこの要素の中のサブ要素として記述される．
