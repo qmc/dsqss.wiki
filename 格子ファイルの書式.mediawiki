@@ -58,7 +58,7 @@
 
 < 格子ファイルの中身の例 ><br>
 
-<nowiki>
+<pre>
 
  <LATTICE>
  <Comment>
@@ -118,5 +118,5 @@
 
 </LATTICE>
 
-</nowiki>
+</pre>
 
