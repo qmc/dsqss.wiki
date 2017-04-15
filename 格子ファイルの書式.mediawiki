@@ -6,4 +6,14 @@
 
 の形式をもつ．
 
+;Lattice
+ファイル全体の要素名．
 
+;Comment
+省略可．無視される．任意のコメント．
+
+;Dimension
+格子の次元．
+
+;LinearSize
+格子のサイズ
