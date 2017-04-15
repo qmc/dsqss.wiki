@@ -38,14 +38,16 @@ mpi を起動するためのコマンドで，通常は mpiexec ですが環境�
 ;nmcs [int]
 １以上の整数値．省略可（デフォルト値 1000）．各セットで物理量計算をおこなうモンテカルロステップ数<br>
 
+<!--
 ・モンテカルロ繰り返し回数<br>
-　・Runtype=0, 3の場合
+　・runtype=0, 3の場合
 
 ::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle.png]]
 
-　・Runtype=1, 2の場合(レプリカ交換)
+　・runtype=1, 2の場合(レプリカ交換)
 
 ::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle2.png]]
+-->
 
 *''seed [int]''
 　乱数種番号 <br>
