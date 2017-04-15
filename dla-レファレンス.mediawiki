@@ -1,9 +1,9 @@
 ==dla==
-dla は dsqss の核になるアプリケーション．
+dla は dsqss の核になるアプリケーションである．
 
 :''mpiexec'' dla ''input_file''
 
-のように実行する．
+で実行する．
 
 ===''mpiexec''===
 
