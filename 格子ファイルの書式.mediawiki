@@ -7,7 +7,7 @@
 の形式をもつ．
 
 ;Lattice
-ファイル全体の要素名．
+ファイル全体の要素名．すべての要素はこの要素の中のサブ要素として記述される．
 
 ;Comment
 省略可．内容は無視される．任意のコメント．
@@ -17,4 +17,30 @@
  例: <Dimension> 2 </Dimension> # 2次元系
 
 ;LinearSize
-格子のサイズ
+格子のサイズ．
+ 例: <LinearSize> 3 4 </LinearSize> # ２次元で，第１次元方向が２，第２次元方向が３の大きさ．
+
+;Beta
+逆温度．
+
+;NumberOfCells
+ユニットセルの総数．
+
+;NumberOfSites
+サイトの総数
+
+;NumberOfInteractions
+相互作用項の総数
+
+;NumberOfSiteTypes
+サイトの種類数
+
+;NuberOfInteractionTypes
+相互作用の種類数
+
+;S
+サイト
+
+;I
+相互作用
+
