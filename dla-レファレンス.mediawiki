@@ -84,10 +84,11 @@ double 型．runtype!=2の時，無視される．runtype=2 の時，省略不�
 ;outfile
 文字列．省略可．デフォルト値　"sample.log"．計算結果ファイル名．<br>
 
-サンプル１:
+<br>
+**''input_file''のサンプル
 # ==== パラメータファイル例  qmc.inp  ====
  # == RUNTYPE ==
- runtype = 0 #指定必須
+ runtype = 0 # must be specified
  
  # == PARAMETER ==
  nmcse   = 100
@@ -101,7 +102,7 @@ double 型．runtype!=2の時，無視される．runtype=2 の時，省略不�
  # == INPUT_FILE ==
  algfile = algorithm.xml
  latfile = lattice.xml
- ## latfile=/home/hoge/qmc/lattice.xmlのような指定も可
+ ## &ldquo;latfile = /home/hoge/qmc/lattice.xml&rdquo; is also fine.
  
  # == OUTPUT_FILE ==
  outfile = qmc.log
