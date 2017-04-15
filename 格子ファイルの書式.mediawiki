@@ -59,11 +59,11 @@
 < 格子ファイルの中身の例 ><br>
 <verbatim>
 <LATTICE>
-<Comment>
- 2-dimension square lattice
-</Comment>
+<Comment><br>
+ 2-dimension square lattice<br>
+</Comment><br>
 
-<Dimension> 2 </Dimension>
+<Dimension> 2 </Dimension><br>
 <LinearSize> 3 4 </LinearSize>
 <Beta> 1 </Beta>
 <NumberOfCells> 12 </NumberOfCells>
