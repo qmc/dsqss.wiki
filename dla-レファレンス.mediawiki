@@ -85,7 +85,7 @@ double 型．runtype!=2の時，無視される．runtype=2 の時，省略不�
 文字列．省略可．デフォルト値　"sample.log"．計算結果ファイル名．<br>
 
 <br>
-<''input_file''のサンプル>
+< ''input_file'' のサンプル>
  # == RUNTYPE ==
  runtype = 0 # must be specified
  
