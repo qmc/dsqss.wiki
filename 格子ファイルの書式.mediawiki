@@ -3,12 +3,12 @@
 
 :&lt;''element_name'' ''attribute''=''value''&gt; ''content'' &lt;&frasl; ''element_name''&gt;
 
-の形式をもつ．つまり，格子ファイルの中身は，
+の形式をもつ．つまり，格子ファイルの中身は，<br>
 
 :&lt;Lattice&gt;
 :&lt;''element_name_1'' ''attribute''=''value_1''&gt; ''content_1'' &lt;&frasl; ''element_name''&gt;
 :&lt;''element_name_2'' ''attribute''=''value_2''&gt; ''content_2'' &lt;&frasl; ''element_name''&gt;
-:&lt;''element_name_3'' ''attribute''=''value_2''&gt; ''content_3'' &lt;&frasl; ''element_name''&gt;
+:&lt;''element_name_3'' ''attribute''=''value_3''&gt; ''content_3'' &lt;&frasl; ''element_name''&gt;
 :&lt;&frasl;Lattice&gt;
 
 の形になる．以下，指定可能な要素名ごとに指定可能な内容と意味を説明する．
