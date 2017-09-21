@@ -18,8 +18,6 @@ number of degrees of freedom.
 ** [https://github.com/qmc/dsqss/archive/v1.1.17+pv1.1.2.tar.gz dsqss-v1.1.17+pmwa-v1.1.2]
 ** [https://github.com/qmc/dsqss/archive/v1.1.16.tar.gz dsqss-v1.1.16]
 
-開発者としては，今後の開発の参考としたいので，どのような利用目的・形態があるかを知りたいと思います． 利用のされる方は，件名「DSQSS user info」(半角英字)としたメールにて， 氏名，所属，利用目的，利用形態などの情報を<span style="color:green">dsqss@issp.u-tokyo.ac.jp</span>まで，お送り下さると幸いです．（利用のための必須条件ではありません．）また，ご感想・バグレポート・ご要望 などがあればぜひお知らせください．ボランティアベースの開発であり，迅速な対応はお約束はできませんが， できるだけ対応できるよう努力します．
-
 == Developers ==
 
 *        Yasuyuki KATO (U. Tokyo)
