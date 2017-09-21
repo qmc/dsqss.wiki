@@ -1,25 +1,22 @@
 __NOTOC__
 == [[Top Page|Top Page]] ==
 
-== 利用者マニュアル ==
-* [[概要|概要]] 
-* [[原理・アルゴリズム|原理・アルゴリズム]] 
-* [[インストール手順|インストール手順]]
-* [[実行方法|実行方法]] 
-* [[入力ファイル|入力ファイル]] 
-* [[出力ファイル|出力ファイル]] 
-* [[参考文献|参考文献]] 
+== Users Manual ==
+* [[Overview|Overview]] 
+* [[Principles|Principles]] 
+* [[Installation|Installation]]
+* [[How to Run|How to Run]] 
+* [[Input Files|Input Files]] 
+* [[Output Files|Output Files]] 
+* [[References|References]] 
 * [[付録|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]]
 
-== レファレンスマニュアル ==
-* [[dla レファレンス|dla レファレンス]] 
-* [[格子定義ファイル|格子定義ファイル]] 
-* [[アルゴリズム定義ファイル|アルゴリズム定義ファイル]] 
-* [[虚時間相関関数定義ファイル|虚時間相関関数定義ファイル]]
+== Reference Manual ==
+* [[dla Reference|dla Reference]] 
+* [[Lattice Definition File|Lattice Definition File]] 
+* [[Algorithm Definition File|Algorithm Definition File]] 
+* [[Correlation Definition File|Correlation Definition File]]
 
-== チュートリアル ==
-* [[計算例|チュートリアル (in Japanese)]] 
-*  [[DSQSS Tutorial (in English)|DSQSS_tutorial.v1.1.0.pdf]]
-
-== 講習会 ==
-* [[講習会|お知らせ、資料など]]
+== Tutorials ==
+* [[DSQSS Tutorial|DSQSS_tutorial.v1.1.0.pdf]]
+* [[Related Presentation|Related Presentation]]
