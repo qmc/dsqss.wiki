@@ -1,15 +1,13 @@
 __NOTOC__
 == [[Home|Home]] ==
 
-
 == 利用者マニュアル ==
 
 * [[概要|概要]] 
 
 * [[原理・アルゴリズム|原理・アルゴリズム]] 
 
-* [[インストール手順|インストール手順]] 
-
+* [[インストール手順|インストール手順]
 * [[パッケージ内容|パッケージ内容]] 
 
 * [[入力ファイル|入力ファイル]] 
@@ -20,6 +18,9 @@ __NOTOC__
 
 * [[付録|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]]
 
+== レファレンスマニュアル ==
+
+* [[dla|入力ファイル]] 
 
 == Tutorial ==
 
