@@ -37,7 +37,7 @@ number of degrees of freedom.
 
 *    GNU General Public License (GPL)
 *    The users are kindly requested to acknowledge the usage of this software in their publication, if any,
-based on the software, and let the developers know its reference information.
+*    based on the software, and let the developers know its reference information.
 
    ++ Acknowledgment Sample ++
  Numerical results in the present paper were obtained by the quantum Monte Carlo program DSQSS(https://github.com/qmc/dsqss/wiki).
