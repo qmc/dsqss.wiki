@@ -17,8 +17,8 @@ __NOTOC__
 * [[アルゴリズム定義ファイル|アルゴリズム定義ファイル]] 
 * [[虚時間相関関数定義ファイル|虚時間相関関数定義ファイル]]
 
-== Tutorial ==
-* [[計算例|チュートリアル (in Japanese)]] 
+== チュートリアル ==
+* [[計算例|チュートリアル (in Japaneｃうーse)]] 
 *  [[DSQSS Tutorial (in English)|DSQSS_tutorial.v1.1.0.pdf]]
 
 == 講習会 ==
