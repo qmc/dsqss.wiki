@@ -10,7 +10,7 @@ number of degrees of freedom.
 
 == [[Users Manual|Users Manual]] ==
 
-== Download ===
+== Download ==
 
 * Latest
 ** [https://github.com/qmc/dsqss/archive/v1.1.17+pv1.1.3.tar.gz dsqss-v1.1.17+pmwa-v1.1.3]
