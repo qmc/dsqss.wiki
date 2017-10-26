@@ -3,7 +3,7 @@ __NOTOC__
 
 == Users Manual ==
 * [[Overview|Overview]] / [[概要|概要]]
-* [[Principles|Principles]] 
+* [[Principles|Principles]] / [[原理|原理・アルゴリズム]]
 * [[Installation|Installation]]
 * [[How to Run|How to Run]] 
 * [[Input Files|Input Files]] 
