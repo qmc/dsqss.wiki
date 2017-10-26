@@ -2,7 +2,7 @@ __NOTOC__
 == [[Top Page|Top Page]] ==
 
 == Users Manual ==
-* [[Overview|Overview]] 
+* [[Overview|Overview]] / [[概要|概要]]
 * [[Principles|Principles]] 
 * [[Installation|Installation]]
 * [[How to Run|How to Run]] 
