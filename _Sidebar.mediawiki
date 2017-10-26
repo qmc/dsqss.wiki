@@ -19,4 +19,4 @@ __NOTOC__
 
 == Tutorials ==
 * [[DSQSS チュートリアル|DSQSS_tutorial.v1.1.0.pdf]] / [[DSQSS Tutorial|DSQSS_tutorial.v1.1.0.pdf]]
-* [[Related Presentation|Related Presentation]] / [[Related Presentation|Related Presentation]]
+* [[講習会|Related Presentation]] / [[講習会|Related Presentation]]
