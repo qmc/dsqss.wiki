@@ -4,11 +4,11 @@ __NOTOC__
 == Users Manual ==
 * [[Overview|Overview]] / [[概要|概要]]
 * [[Principles|Principles]] / [[原理・アルゴリズム|原理]]
-* [[Installation|Installation]]
-* [[How to Run|How to Run]] 
-* [[Input Files|Input Files]] 
-* [[Output Files|Output Files]] 
-* [[References|References]] 
+* [[Installation|Installation]] / [[インストール手順|インストール]]
+* [[How to Run|Usage]] / [[実行方法|実行方法]]
+* [[Input Files|Input Files]] / [[入力ファイル|入力ファイル]]
+* [[Output Files|Output Files]] / [[出力ファイル|出力ファイル]]
+* [[References|References]] / [[参考文献|参考文献]]
 * [[付録|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]]
 
 == Reference Manual ==
