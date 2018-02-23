@@ -1,0 +1,77 @@
+=== Requirements ===
+
+* MPI
+* BLAS
+* LAPACK
+
+=== Install all packages ===
+
+ $ git clone https://github.com/qmc/dsqss
+ $ cd dsqss
+ $ vi runConfigure
+     # Modify the following configurations
+     # Currently, dla requires MPI. Please specify `PARALLEL=YES`
+     # CC          :: C compiler command
+     # CXX         :: C++ compiler command
+     # CXXFLAGS    :: C++ compiler flags
+     # CPPFLAGS    :: Preprocessor flags
+     # LDFLAGS     :: Linker flags
+     # LIBS        :: Libraries(blas,lapack)
+     # INSTALL_DIR :: Installation directory
+ $ ./runConfigure
+ $ make
+ $ make install
+
+Executable files, '''dla''' , '''dla_alg''' , '''lattgene_C''', '''lattgene_T''', '''hamgen_H''', '''hamgen_B''', will be installed into $INSTALL_DIR/bin .
+
+=== Build individuals ===
+
+*'''lattgene'''
+ $ make lattgene
+
+*'''dla_alg'''
+ $ make dla_alg
+
+*Archive file '''dsqss-x.x.xx.tar.bz2'''
+ $ make dist
+
+*Archive file '''dsqss-x.x.xx-YYYYmmdd.tar.bz2'''
+ $ make distx
+
+*Archive file '''dsqss-x.x.xx-YYYYmmddHHMM.tar.bz2'''
+ $ make distx2
+
+*Version (x.x.xx in '''dsqss-x.x.xx''') is specified by '''AC_INIT''' in '''configure.ac'''
+
+<!--
+*User manual(HTML)
+ $ make sphinx
+
+*プログラムドキュメント(html)の生成
+ $ make doxygen
+ -->
+
+
+=== Test ===
+
+ $ make check
+
+=== Environments confirmed ===
+
+* OS
+**Ubuntu Linux 10.10 64-bit
+**Ubuntu Linux 11.04 64-bit
+**Ubuntu Linux 12.04 64-bit
+**CentOS 5.3 64-bit
+* Compilers
+** Gnu C++ Compiler 4.1.x
+**Gnu C++ Compiler 4.4.x
+**Gnu C++ Compiler 4.6.x
+**Intel C++ Compiler 11.1
+**Intel C++ Compiler 12.1
+**OpenMPI 1.4.1
+**OpenMPI 1.4.3
+**Intel MPI 4.0
+* Supercomputers
+** K-computer
+** ISSP/UTokyo supercomputer system B (sekirei)
