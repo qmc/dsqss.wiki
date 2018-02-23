@@ -66,11 +66,11 @@ Sample 2:
 
 ====Input parameters====
 *''runtype [int]''
-::Kind of simulation.
-**0: Normal
-**1: Replica exchange w.r.t. external field
-**2: Replica exchange w.r.t. inverse temperature
-**3: Nontrivial parallelization
+**Kind of simulation.
+***0: Normal
+***1: Replica exchange w.r.t. external field
+***2: Replica exchange w.r.t. inverse temperature
+***3: Nontrivial parallelization
 **For detail of replica exchange calculations, see examples.
 **Required
 
