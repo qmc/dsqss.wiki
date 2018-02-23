@@ -7,7 +7,7 @@ __NOTOC__
 * [[Installation|Installation]] / [[インストール手順|インストール]]
 * [[Usage|Usage]] / [[実行方法|実行方法]]
 * [[Input Files|Input Files]] / [[入力ファイル|入力ファイル]]
-* Output Files / [[出力ファイル|出力ファイル]]
+* [[Output Files|Output Files]] / [[出力ファイル|出力ファイル]]
 * [[参考文献|References]] / [[参考文献|参考文献]]
 * [[Appendix|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]] / [[付録|http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/qmc/dsqss/html/index.html]]
 
