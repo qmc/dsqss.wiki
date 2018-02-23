@@ -1,5 +1,5 @@
 __NOTOC__
-== [[Top Page|トップページ]] ==
+== [[Top Page|Top Page]] /  [[トップページ|トップページ]] ==
 
 == Users Manual ==
 * [[Overview|Overview]] / [[概要|概要]]
