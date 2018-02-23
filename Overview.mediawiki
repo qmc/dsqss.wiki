@@ -1,0 +1,19 @@
+DSQSS is an open-source software package to solve quantum many-body problem defined on discrete space based by using quantum Monte Carlo method based on continuous imaginary time path-integral and the directed loop algorithm.
+By giving input files describing information about lattice and interaction (elements of local Hamiltonian), DSQSS can deal with several models and lattices.
+For example, you can perform finite temperature calculation of XXZ spin model by specifing parameters such as dimension, size of lattice, anisotropic coupling constants, length of spin, strength of magnetic field, temperature.
+You can calculate Bose-Hubbard model as well as quantum spin model.
+PMWA (Parallel Multi Worm Algorithm) suits for large-scale non-trivial parallel calculation by domain parallelization.
+
+DSQSS consists of the following sub packages.
+
+* serial (/dsqss)
+** Hamiltonian file generators: '''hamgen_H, hamgen_B'''
+** Lattice file generators: '''lattgene_C, lattgene_T'''
+** Algorithm file generator: '''dla_alg'''
+** QMC engine (directed loop algorithm): '''dla'''
+* non-trivial parallel (/pmwa)
+** Lattice file generator: '''lattgene_P'''
+** QMC engine (multiworm): '''dla_P'''
+* tools (/tool)
+** Analyzer: '''merge.pl'''
+** Plotting: '''plot.pl'''
