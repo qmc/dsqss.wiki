@@ -11,7 +11,7 @@ For other lattices, please consult [[Lattice Definition File|Lattice Definition 
 *hamiltonian.xml
 ::A file describing elements of local Hamiltonian. '''hamgen_H''' and '''hamgen_B''' generate '''hamiltonian.xml''' for Heisenberg model and Bose-Hubbard model, respectively (see [[Usage|Usage]].) For other Hamiltonians, please consult [[DSQSS Tutorial (PDF)|DSQSS_tutorial.v1.1.0.pdf]].
 
-==== Format of parameter file ('''qmc.inp''') ===
+=== Format of parameter file ('''qmc.inp''') ===
 *the number of characters in a line is limited 256.
 *One line stands for just one data as '''name = value'''.
 *white spaces and blank lines can be insert (will be ignored.)
@@ -64,7 +64,7 @@ Sample 2:
  # == OUTPUT_FILE ==
  outfile = qmc.log 
 
-====入力パラメータの説明====
+====Input parameters====
 *''runtype [int]''
 ::Kind of simulation.
 **0: Normal
