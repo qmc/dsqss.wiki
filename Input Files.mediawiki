@@ -1,0 +1,149 @@
+'''dla''' takes an input file describing the length of Monte Carlo calculation and the names of other I/O file names.
+
+=== Input files ===
+*qmc.inp
+::A parameter file for control a simulation (see [[dla レファレンス|Reference]].)
+*lattice.xml
+::A file describing information of lattice and inverse temperature. '''lattgene_C''' and '''lattgene_T''' generate '''lattice.xml''' for a hypercubic lattice and a triangular lattice, respectively (see [[Usage|Usage]].)
+For other lattices, please consult [[Lattice Definition File|Lattice Definition File]].
+*algorithm.xml
+::A file describing information of algorithm such as scattering ratio of worms at vertex. '''dla_alg''' can convert it from a Hamiltonian file (see [[Usage|Usage]].) For detail of this file, please consult [[Algorithm Definition File|Algorithm Definition File]].
+*hamiltonian.xml
+::A file describing elements of local Hamiltonian. '''hamgen_H''' and '''hamgen_B''' generate '''hamiltonian.xml''' for Heisenberg model and Bose-Hubbard model, respectively (see [[Usage|Usage]].) For other Hamiltonians, please consult [[DSQSS Tutorial (PDF)|DSQSS_tutorial.v1.1.0.pdf]].
+
+==== Format of parameter file ('''qmc.inp''') ===
+*the number of characters in a line is limited 256.
+*One line stands for just one data as '''name = value'''.
+*white spaces and blank lines can be insert (will be ignored.)
+*Case insencitive except for filenames.
+*Characters between '''#''' and end-of-line will be ignored (comment).
+
+Sample 1:
+ # ==== qmc.inp  ====
+ # == RUNTYPE ==
+ runtype = 0 # mandatory
+ 
+ # == PARAMETER ==
+ nmcse   = 100
+ nmcsd   = 500
+ nmcs    = 1000
+ nset    = 10
+ seed    = 198212240
+ nvermax = 10000
+ nsegmax = 10000
+ 
+ # == INPUT_FILE ==
+ algfile = algorithm.xml
+ latfile = lattice.xml
+ ## fullpath is accepted (e.g. latfile=/home/hoge/qmc/lattice.xml)
+ 
+ # == OUTPUT_FILE ==
+ outfile = qmc.log
+
+Sample 2:
+ # ==== qmc.inp  ====
+ # == RUNTYPE ==
+ runtype = 2 #Replica exchange Monte Carlo w.r.t. inverse templerature
+ 
+ # == PARAMETER ==
+ nmcse   = 100
+ nmcsd   = 500
+ nmcs    = 500
+ nset    = 100
+ seed    = 71443116
+ nrep    =   8    # the number of replicas
+ vb      = 0.1    # the minimum value of inverse temperature
+ db      = 0.03   # delta of inverse temperature
+ nvermax = 10000
+ nsegmax = 10000
+ 
+ # == INPUT_FILE ==
+ algfile = algorithm.xml
+ latfile = lattice.xml
+ 
+ # == OUTPUT_FILE ==
+ outfile = qmc.log 
+
+====入力パラメータの説明====
+*''runtype [int]''
+::Kind of simulation.
+**0: Normal
+**1: Replica exchange w.r.t. external field
+**2: Replica exchange w.r.t. inverse temperature
+**3: Nontrivial parallelization
+**For detail of replica exchange calculations, see examples.
+**Required
+
+*''nmcse [int]''
+**The number of sweeps of trial MC to determine how many worms be inserted during one MC sweep
+**Optinoal (default: 1000)
+
+*''nmcsd [int]''
+**The number of sweeps MC sweeps WITHOUT measuring
+**Optional (default: 1000)
+*''nmcs [int]''
+**The number of sweeps MC sweeps WITH measuring
+**Optional (default: 1000)
+*''nset [int]''
+**The number of MC sets
+**One MC set includes (nmcsd+nmcs) MC sweeps.
+**For the replica exchange method, this corresponds to the number of the trials to exchange.
+**Optional (default: 10)
+
+*Schematic pictures of Monte Carlo Sweeps<br>
+**Runtype=0, 3の場合
+
+::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle.png]]
+
+**Runtype=1, 2の場合(Replica exchange)
+
+::[[https://raw.githubusercontent.com/k-sakakura/test_issp/master/MC_cycle2.png]]
+
+*''seed [int]''
+**A seed of pseudo random number
+**Optional (default: 198212240)
+
+*''nvermax [int]''
+**The upper limit of the number of the vertex
+**Optional (default: 10000)
+
+*''nsegmax [int]''
+**The upper limit of the number of the segments
+**Optional (default: 10000)
+
+*''nrep [int]''
+**The number of replicas
+**Required (runtype=1 or 2)
+
+*''vf [double]''
+**The lower limit of external field for replica exchange method
+**Required (runtype=1)
+
+*''df [double]''
+**The interval of external field for replica exchange method
+**Required (runtype=1)
+
+*''vb [double]''
+**The lower limit of inverse temperature for replica exchange method
+**Required (runtype=2)
+
+*''db [double]''
+**The interval of inverse temperature for replica exchange method
+**Required (runtype=2)
+
+*''algfile [char]''
+**The name of algorithm file (input)
+**Optional (default: "algorithm.xml")
+
+*''latfile [char]''
+**The name of lattice file (input)
+**Optional (default: "lattice.xml")
+
+*''outfile [char]''
+**The name of result file (output)
+**Optional (default: "sample.log")
+
+
+===Schematic picture for a simulation flow===
+
+[[simulation.png]]
