@@ -5,7 +5,7 @@ __NOTOC__
 * [[Overview|Overview]] / [[概要|概要]]
 * [[原理・アルゴリズム|Principles]] / [[原理・アルゴリズム|原理]]
 * [[Installation|Installation]] / [[インストール手順|インストール]]
-* [[実行方法|Usage]] / [[実行方法|実行方法]]
+* [[Usage|Usage]] / [[実行方法|実行方法]]
 * [[入力ファイル|Input Files]] / [[入力ファイル|入力ファイル]]
 * [[出力ファイル|Output Files]] / [[出力ファイル|出力ファイル]]
 * [[参考文献|References]] / [[参考文献|参考文献]]

@@ -1,0 +1,85 @@
+=== Usage ===
+DSQSS is a package consisting of several software programs.
+'''dla''', which is the core program of DSQSS, is designed to treat very broad ranged model Hamiltonian and shape of lattice. As a result, the scattering rule of worms ('''algorithm.xml''') and the shape of lattice ('''lattice.xml''') should be specified in input files of '''dla'''.
+A converter ('''dla_alg''') from a file describing the elements of local Hamiltonian ('''hamiltonian.xml''') to another describing scatterings ('''algorithm.xml'''),
+generators ('''hamgen_H, hamgen_B''') making '''hamiltonian.xml''' for Heisenberg model and Bose-Hubbard model are prepared.
+For lattice file, '''lattgene_C''' and '''lattgene_T''' for hypercubic lattice and triangular lattice, respectively, are also served.
+Finally, DSQSS includes a utility tool to collect results of simulation, '''merge.pl''', and another tool to generate plot files of Gnuplot, '''plot.pl'''.
+
+[[io.png]]
+
+=== Executable files ===
+==== dla ====
+'''dla''', a main file of DSQSS, is a QMC program adopt for directed loop algorithm.
+This can calculate several observables, such as energy and specific heat.
+This takes 
+[[Lattice Definition File]], [[Algorithm Definition File]] and [[dla Reference|Configuration File]] 
+as input files and generates a result file (see [[Input Files]] and [[Output Files]].)
+MPI parallelization enables '''dla''' to random seed parallelization (trivial parallelization).
+Result files are named as '''Basename.rank'''.
+DSQSS-1.1 implements the extended ensemble calculation based on the replica exchange Monte Carlo for external field and temperature.
+
+==== hamgen_H ====
+An utility tool to generate a Hamiltonian file for Heisenberg model, '''hamiltonian.xml'''.
+ $ $INSTALL_DIR/bin/hamgen_H M J F
+where
+*M [int]
+::The number of sub-spins on each site. ( M=1,2,3 ... for S=1/2,1,3/2 ... ) 
+*J [double]
+::The coupling constant (positive for ferromagnets)
+*F [double]
+::The magnetic field in the pair Hamiltonian. ( = H/z if the field H is shared equally by all pairs, where z = 2 for a ring geometry. )
+
+==== hamgen_B ====
+An utility tool to generate a Hamiltonian file for Bose-Hubbard model, '''hamiltonian.xml'''.
+ $ $INSTALL_DIR/bin/hamgen_B M J V U F
+where
+* M [int]
+::the maxmum number of bosons on each site
+* J [double]
+::the hopping constant (positive)
+* V [double]
+::the nearest neighbor interaction (positive for replusive)
+* U [double]
+::the on-site interaction (positive for replusive) ( = u/z if the field u is the field per site.)
+* F [double]
+::the chemical potential in the pair Hamiltonian ( = H/z if the field H is the field per site and H is shared equally by all pairs, e.g., F = H/4 for a square lattice. )
+
+==== dla_alg ====
+An utility tool to convert from a Hamiltonian file ('''hamiltonian.xml''') to an algorithm file ('''algorithm.xml''').
+
+ $ $INSTALL_DIR/bin/dla_alg hamiltonian.xml algorithm.xml
+
+==== lattgene_C ====
+An utility tool to generate a lattice file for periodical hypercubic lattice, '''lattice.xml'''.
+ $ $INSTALL_DIR/bin/lattgene D L B
+where
+*D [int]
+::The number of dimension
+*L [int]
+::The liner size of the lattice ( L0,L1 ..., must be even number.)
+*B [double]
+::The inverse tempereture.
+
+For '''D>1''', you can specify different length along each dimensions.
+
+ $ $INSTALL_DIR/bin/lattgene 2 4 6 1.2
+ # A lattice file for 4x6 square lattice and beta=1.2 are generated.
+
+ $ $INSTALL_DIR/bin/lattgene 2 4 1.2
+ # A lattice file for 4x4 square lattice and beta=1.2 are generated.
+
+
+==== merge.pl ====
+An utility tool collects results of random seed parallelized simulations and calculates mean value and statistical error.
+
+ $ $INSTALL_DIR/bin/merge.pl qmc.log
+ # merge qmc.log.* and generate qmc.log
+
+==== plot.pl ====
+An utility tool to generate plot file of Gnuplot.
+
+==== inpgene ====
+Interactive generator of adove input files.
+
+ $ $INSTALL_DIR/bin/inpgene 
