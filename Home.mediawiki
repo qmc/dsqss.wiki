@@ -2,6 +2,8 @@
 
 [[ホーム|日本語]]
 
+'''Main repository has been moved to [https://github.com/issp-center-dev/dsqss issp-center-dev/dsqss]'''
+
 DSQSS is a program package for solving quantum many-body problems defined on lattices.
 It is based on the quantum Monte Carlo method in Feynman's path integral representation.
 It covers a broad range of problems taking input files that define arbitrary unit cells
